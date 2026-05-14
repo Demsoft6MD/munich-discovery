@@ -1,266 +1,3437 @@
-<script>
-    // Tab switching
-    function switchTab(tabName, button) {
-        const contents = document.querySelectorAll('.tab-content');
-        contents.forEach(content => content.classList.remove('active'));
+<!DOCTYPE html>
+<html lang="en">
+<head><script type='text/javascript' src='https://ppl-ai-code-interpreter-files.s3.amazonaws.com/arqXRDTXx-VgZToeUVtYrHghYvpOkAQu-h60UfT_pp6HV0b_-5Paeb_0iV0hZzdafMAs6og4TVP1XuegWUo5IMihQrfyKrfcPOTsMsnQG3xgjimpB7YgQ7ApBVPIDuuPFnbuNfGXpkB1rp-hIY7ufY-H2j2ASn6jmyQg4p4JACSI4_BDlWQw7uZN58tSiNIo9P7y1UngETtbHP2uWnz5NR9S2tg9pvraLxeHXTmLeqHDFbDVzCU91gkZ5bSAeVzjxg8MX0HQIf6FO613nWJgQML0XdUZDwCrQbWu3dFfTsszcYi87h2PsLPqn_rSsz5fA9Vf8-rAMI_HNSaHr8DFp8Jb7Opv64NFwxgdrVUmFoy447gepRB3-JRqMx_L2olKv7mpaN-PkOWwm5UC_qALUp599PvGBPiIhWguJ33NNNf-LI5m_AOgl3muIRrlZCs_ISOjjNDP90ZJ8FPq7WE78Li1QHXnJWGu-QjCfY28ygp2rh9ou1T_A5p4XjJAb0ppPRfbYjJYBeFppRZoCnwywUOtK2FFycqsDhBghowU9oPh325SFWkaxqz8MEGqrTDM1tsdaydPkaox4keK-V5RKPSoFSojva7FZVWnVH-CJs_Q6jNxZOyTczOio2CnDXnKZBocCOxtTmxPWT7iaft6Js8HBuQBOb1JCxsdveDVWL3Q6b_ApaftY0-pickucs451g3Z__GuG8RMIk_vzaiwQe-HfRzPJyTfTRCiaKiqX5NK5UHeP9aqezYWmEsSkIr79BRqD6YWYeP3m7IOR-i104UryLpHKmo5ytu3N9O901tfRdy58jKhEKyaOQmfOKBWQFSRyjvUk7bDH4RrIvVJpL75TNjz5F-FxWZ0jq2EaPqk6RoKpeEi2E-s6vdwK61uzrZD3pipu5C9MW_gAKTmRI-3EkApB8rVD-rZnoan-XGReFx7undmWFd_yXfrUvHox9UN91rSH9umz-BlcioudIqNym-MSppwk7zqyTtKWVv263WPGGjeuZ17zK6wTDRK1Qc1tC8Cxrdoyug2w2OX83S2bHebbZcMVk_ioyVBw2oAjYCoRocPzseqa93rgxrDQBoqW9-IngxzMZHLlby9HTquWuwgR8PYJauLyF1Yv6La_vp_VbSOYvEZ0Qi79p9LOTAvRqlPEWp-WEGLVn03Vga1z1z_rLMoVAjk2murMl_l6hXa1udB9LVSZ-pUOtzkE6mzLtPV0b38P4N1am-2NxL3VRAngwlqp_n7SS_IBzdbBFXrkB9YpWvIMewVCa-bVDkrW24IzdvWRcsf3rpxTOIWnmZmL_Xn_nKYj0I2j21TiMBhkRgRwHn15pISQrANk_LlAWrIkFv9FYnpRiKmhrcN_9acBic_BU_KfQ9W_s4pyP1klHq6fJ6DHvD-126291AqgHugSsZMxgq68yudbxpjnI9wgzYXYBiJmn9BjvFPKVEeHncHiHRSf2ho5XRahpU4oUvE856dwk1AEyNT4E4p-kvsigC3THgwFBoikFVaukKYfmmrRLqwBMruW50mtCPQu4owGMwsYYNPF-qZtMGmr7NkIGURavS3Dzs_kI6LIte-0HpCf0DPZZ3gBS50GHPK-IvCpWJxA-7wIRHUXsrTQ8XwK0prxLL8QiS05WuI7uwn4hMzTGVGyONUBvFNAes8lOdo8GD_8NMqOkHFCO3UYrQ2Q7C2SExIvycPzVnZC6_d9S8LjVoVxA9yRRu9MysgGfgdp_Jfu1b4MfxW0BlYv3PNAg_slLA4zS4TDg2iQTXwnZtJLf4HoPaZkl9joJoDP96IWix1IPvv2paVV0H5FXU6vaS1TwAgAx2F_ywvArIPMeq0Qnn3-OeBfZ1IHns7NvYnopkcUbvYjQ4AGkG_7y0FZdPlnHcb196vUbVtmK8lE2MMBmUHIa724gwGXM-XNJkPGNyCLX9jBuiFzwK5GPyJrVMLqfj1eGWhD-T-V6u-bzM8BRMgXpc7zakvPC280IIF24VPr2VrT1UDu_K3aRGpnwQVP8uJ9wP9I8DP-zpnn14QH6DH-coeZK9lmbSwzFWmJ9AFPkdjmvMpKtzKCJ7ZQAHrH7iTtO9MMV_fIW21MgVZyDjM-6x2DH7S31Vns1_xVSjfR2pKdilwIO16nFgz0GHchXzLHll47LMxWs4R3jGK6sDVDa2fgEQD9DWvOcg5MYZ1gd97A1naIApdsrgpo2cn66fCpLLB_wViqA1XiuSivv8_LLL-WL1B66biyIE_GoCZimkHQGiSujUX4NiAzzHIe6qCpatWiOnP1H2Bqzek5UM2T96jzDwM2dPJpv4pTBH4ummdIughRw6hat0EGiS2SnEuvRwiAxZYo1VSwuliChl8QtMwpJkQe15YevRjoeM9oLbxpX2W1NMJV6UqqJsZOu6KAXAMz5ErpJsVIYaDiPtsrrhOJIoUwGodVHr7P3gDlzQf6L6Qm-PD5nVzU-wxFsfuVpgbvNS4YNZ-ZAZoAIX3cjuN2BkSWxXdeaw2rjpfqDI57NTWrwvLKQDt1OcdKTBy8REO5OQEakwTTsSenLQSaenDwJeR8ChL2pugwZrG8d4xMffWlwGR9MavKml46hYSMuoaWkU_Ii2O8Pa9CHpkwp9ZFJNM9JKA20d9ThNGm0TPj8kpSiCzswcDc4RkKlAku6opLDuDDO2oXT5W9ZFwlygQ1WZWug8eNV8pcuGKZBUYb7FyC8hlA6zRthl1fbt5FnWyi8XN-ZJqj5hnu4d0KY5pcGD91oDLI5QIb3G4LZKcN0LIdVWIWyD1GbnlWgnUtivXUzLsADvCH1a3CcbrcqeWQAvqXhKDtHT0'></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Munich Region Discovery Feed</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-        const buttons = document.querySelectorAll('.tab-btn');
-        buttons.forEach(btn => btn.classList.remove('active'));
+        :root {
+            --color-bg-base: #0f172a;
+            --color-surface: #1e293b;
+            --color-text: #f1f5f9;
+            --color-text-secondary: #cbd5e1;
+            --color-primary: #38bdf8;
+            --color-primary-hover: #0284c7;
+            --color-success: #22c55e;
+            --color-warning: #f59e0b;
+            --color-error: #ef4444;
+            --color-border: #334155;
+        }
 
-        document.getElementById(tabName).classList.add('active');
-        button.classList.add('active');
-    }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background-color: var(--color-bg-base);
+            color: var(--color-text);
+            line-height: 1.6;
+        }
 
-    // Event modal functionality
-    function openEventModal(eventId) {
-        const eventDetails = {
-            'starwars': {
-                title: 'The Fans Strike Back - Star Wars Exhibition',
-                content: `
-                    <div class="modal-section">
-                        <h3>Event Overview</h3>
-                        <div class="modal-details">
-                            <p><strong>Duration:</strong> Until 28 February 2026</p>
-                            <p><strong>Location:</strong> Munich Exhibition Center, Messegelände</p>
-                            <p><strong>Hours:</strong> Daily 10am-7pm (Extended Fri-Sat until 10pm)</p>
-                            <p><strong>Price:</strong> €25-27 adults, €18-20 kids, Family tickets available</p>
-                        </div>
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0284c7 0%, #38bdf8 100%);
+            padding: 30px 0;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(2, 132, 199, 0.3);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.95;
+        }
+
+        .header-controls {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            flex-wrap: wrap;
+            margin-top: 15px;
+        }
+
+        .refresh-btn {
+            padding: 8px 16px;
+            background-color: rgba(255, 255, 255, 0.2);
+            color: white;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+        }
+
+        .refresh-btn:hover {
+            background-color: rgba(255, 255, 255, 0.3);
+            border-color: rgba(255, 255, 255, 0.5);
+        }
+
+        .datetime-display {
+            font-size: 0.95rem;
+            opacity: 0.9;
+        }
+
+        .tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        .tab-btn {
+            padding: 12px 24px;
+            background-color: var(--color-surface);
+            color: var(--color-text);
+            border: 2px solid var(--color-border);
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .tab-btn:hover {
+            border-color: var(--color-primary);
+            background-color: #334155;
+        }
+
+        .tab-btn.active {
+            background-color: var(--color-primary);
+            border-color: var(--color-primary);
+            color: #0f172a;
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            grid-column: 1 / -1;
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--color-primary);
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+
+        .news-card {
+            background-color: var(--color-surface);
+            border: 1px solid var(--color-border);
+            border-radius: 12px;
+            padding: 20px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .news-card:hover {
+            border-color: var(--color-primary);
+            box-shadow: 0 8px 24px rgba(56, 189, 248, 0.2);
+            transform: translateY(-4px);
+        }
+
+        .news-card.today {
+            border-left: 4px solid var(--color-success);
+        }
+
+        .news-card.upcoming {
+            border-left: 4px solid var(--color-warning);
+        }
+
+        .card-tag {
+            display: inline-block;
+            padding: 4px 12px;
+            background-color: var(--color-primary);
+            color: #0f172a;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        .card-tag.culture {
+            background-color: #a78bfa;
+        }
+
+        .card-tag.event {
+            background-color: #f43f5e;
+        }
+
+        .card-tag.music {
+            background-color: #ec4899;
+        }
+
+        .card-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: var(--color-text);
+        }
+
+        .card-meta {
+            font-size: 0.9rem;
+            color: var(--color-text-secondary);
+            margin-bottom: 15px;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .card-meta span {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .card-description {
+            color: var(--color-text-secondary);
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 15px;
+            border-top: 1px solid var(--color-border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .location {
+            font-size: 0.85rem;
+            color: var(--color-text-secondary);
+            background-color: rgba(56, 189, 248, 0.1);
+            padding: 6px 12px;
+            border-radius: 6px;
+            width: fit-content;
+        }
+
+        .distance-badge {
+            display: inline-block;
+            background-color: rgba(56, 189, 248, 0.15);
+            color: var(--color-primary);
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .stat-box {
+            background-color: var(--color-surface);
+            border: 1px solid var(--color-border);
+            border-radius: 8px;
+            padding: 16px;
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--color-primary);
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: var(--color-text-secondary);
+            margin-top: 6px;
+        }
+
+        .weather-box {
+            background: linear-gradient(135deg, #3b82f6 0%, #06b6d4 100%);
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .weather-box h4 {
+            color: white;
+            margin-bottom: 12px;
+        }
+
+        .gliding-stat {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        .gliding-item {
+            background-color: rgba(255, 255, 255, 0.15);
+            padding: 10px;
+            border-radius: 6px;
+            color: white;
+            font-size: 0.9rem;
+        }
+
+        .gliding-item strong {
+            display: block;
+            font-size: 1.2rem;
+            margin-bottom: 4px;
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.6);
+            overflow-y: auto;
+        }
+
+        .modal.active {
+            display: block;
+        }
+
+        .modal-content {
+            background-color: var(--color-surface);
+            margin: 5% auto;
+            padding: 0;
+            border-radius: 12px;
+            max-width: 700px;
+            box-shadow: 0 12px 48px rgba(0, 0, 0, 0.5);
+            animation: slideIn 0.3s ease;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .modal-header {
+            padding: 20px;
+            border-bottom: 1px solid var(--color-border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .modal-header h2 {
+            margin: 0;
+            color: var(--color-text);
+        }
+
+        .modal-close {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--color-text-secondary);
+            cursor: pointer;
+            border: none;
+            background: none;
+            padding: 0;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            transition: all 0.2s ease;
+        }
+
+        .modal-close:hover {
+            color: var(--color-primary);
+            background-color: rgba(56, 189, 248, 0.1);
+        }
+
+        .modal-body {
+            padding: 20px;
+            max-height: 70vh;
+            overflow-y: auto;
+        }
+
+        .modal-section {
+            margin-bottom: 20px;
+        }
+
+        .modal-section h3 {
+            font-size: 1.1rem;
+            color: var(--color-primary);
+            margin-bottom: 12px;
+            margin-top: 0;
+        }
+
+        .modal-details {
+            background-color: rgba(56, 189, 248, 0.1);
+            border-left: 3px solid var(--color-primary);
+            padding: 12px;
+            border-radius: 6px;
+            margin-bottom: 12px;
+        }
+
+        .modal-details p {
+            margin: 8px 0;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        .station-card {
+            background-color: var(--color-bg-base);
+            border: 1px solid var(--color-border);
+            border-radius: 8px;
+            padding: 12px;
+            margin-bottom: 10px;
+        }
+
+        .station-card h4 {
+            margin: 0 0 8px 0;
+            color: var(--color-primary);
+            font-size: 0.95rem;
+        }
+
+        .station-card p {
+            margin: 4px 0;
+            font-size: 0.85rem;
+            color: var(--color-text-secondary);
+        }
+
+        @media (max-width: 768px) {
+            .modal-content {
+                margin: 20% auto;
+                width: 90%;
+            }
+        }
+
+        @media (max-width: 768px) {
+
+        .gliding-item strong {
+            display: block;
+            font-size: 1.2rem;
+            margin-bottom: 4px;
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.6);
+            overflow-y: auto;
+        }
+
+        .modal.active {
+            display: block;
+        }
+
+        .modal-content {
+            background-color: var(--color-surface);
+            margin: 5% auto;
+            padding: 0;
+            border-radius: 12px;
+            max-width: 700px;
+            box-shadow: 0 12px 48px rgba(0, 0, 0, 0.5);
+            animation: slideIn 0.3s ease;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .modal-header {
+            padding: 20px;
+            border-bottom: 1px solid var(--color-border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .modal-header h2 {
+            margin: 0;
+            color: var(--color-text);
+        }
+
+        .modal-close {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--color-text-secondary);
+            cursor: pointer;
+            border: none;
+            background: none;
+            padding: 0;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            transition: all 0.2s ease;
+        }
+
+        .modal-close:hover {
+            color: var(--color-primary);
+            background-color: rgba(56, 189, 248, 0.1);
+        }
+
+        .modal-body {
+            padding: 20px;
+            max-height: 70vh;
+            overflow-y: auto;
+        }
+
+        .modal-section {
+            margin-bottom: 20px;
+        }
+
+        .modal-section h3 {
+            font-size: 1.1rem;
+            color: var(--color-primary);
+            margin-bottom: 12px;
+            margin-top: 0;
+        }
+
+        .modal-details {
+            background-color: rgba(56, 189, 248, 0.1);
+            border-left: 3px solid var(--color-primary);
+            padding: 12px;
+            border-radius: 6px;
+            margin-bottom: 12px;
+        }
+
+        .modal-details p {
+            margin: 8px 0;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        .station-card {
+            background-color: var(--color-bg-base);
+            border: 1px solid var(--color-border);
+            border-radius: 8px;
+            padding: 12px;
+            margin-bottom: 10px;
+        }
+
+        .station-card h4 {
+            margin: 0 0 8px 0;
+            color: var(--color-primary);
+            font-size: 0.95rem;
+        }
+
+        .station-card p {
+            margin: 4px 0;
+            font-size: 0.85rem;
+            color: var(--color-text-secondary);
+        }
+
+        @media (max-width: 768px) {
+            .modal-content {
+                margin: 20% auto;
+                width: 90%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+
+            header h1 {
+                font-size: 1.8rem;
+            }
+
+            header p {
+                font-size: 0.95rem;
+            }
+
+            .header-controls {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 10px;
+            }
+
+            .tabs {
+                flex-direction: column;
+            }
+
+            .tab-btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🎭 Munich Region Discovery Feed</h1>
+            <p>Hallbergmoos • Munich • Freising • Dachau • Erding • Eching • Moosburg • Ismaning • Unterschleißheim • Oberschleißheim</p>
+            <div class="header-controls">
+                <div class="datetime-display" id="currentDateTime">Sunday, 18 January 2026 • 13:16 CET</div>
+                <div style="display: flex; gap: 10px; align-items: center;">
+                    <label style="color: white; font-size: 0.9rem; display: flex; align-items: center; gap: 8px;">
+                        <input type="checkbox" id="autoRefreshToggle" style="cursor: pointer;">
+                        Auto-Refresh
+                    </label>
+                    <select id="refreshInterval" style="padding: 6px 10px; border-radius: 6px; background-color: rgba(255,255,255,0.2); color: white; border: 1px solid rgba(255,255,255,0.3); font-size: 0.85rem; cursor: pointer;">
+                        <option value="300000">5 min</option>
+                        <option value="600000">10 min</option>
+                        <option value="900000">15 min</option>
+                        <option value="1800000">30 min</option>
+                    </select>
+                    <button class="refresh-btn" onclick="manualRefresh()">⟳ Refresh Now</button>
+                    <div id="refreshStatus" style="color: #cbd5e1; font-size: 0.8rem; min-width: 120px; text-align: right;"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Navigation Tabs -->
+        <div class="tabs">
+            <button class="tab-btn active" onclick="switchTab('next24', this)">⏰ Next 24 Hrs</button>
+            <button class="tab-btn" onclick="switchTab('next7', this)">📅 Next 7 Days</button>
+            <button class="tab-btn" onclick="switchTab('next4weeks', this)">📆 Next 4 Weeks</button>
+            <button class="tab-btn" onclick="switchTab('further', this)">🗓️ Further Ahead</button>
+            <button class="tab-btn" onclick="switchTab('interests', this)">🎯 Your Interests</button>
+            <button class="tab-btn" onclick="switchTab('weather', this)">🌤️ Weather & Alerts</button>
+            <button class="tab-btn" onclick="switchTab('gliding', this)">✈️ Gliding Status</button>
+        </div>
+
+        <!-- NEXT 24 HOURS -->
+        <div id="next24" class="tab-content active">
+            <div class="stats">
+                <div class="stat-box">
+                    <div class="stat-number">8</div>
+                    <div class="stat-label">Featured Events</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">0 to -1°C</div>
+                    <div class="stat-label">Current Conditions</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">❄️</div>
+                    <div class="stat-label">Overcast • No Rain Today</div>
+                </div>
+            </div>
+
+            <div class="news-grid">
+                <div class="section-title">🕐 Today's Featured Events (Sunday, Jan 18)</div>
+                
+                <div class="news-card today" onclick="openEventModal('starwars')">
+                    <span class="card-tag culture">Exhibition</span>
+                    <h3 class="card-title">The Fans Strike Back - Star Wars Exhibition</h3>
+                    <div class="card-meta">
+                        <span>📅 Until Feb 28, 2026</span>
+                        <span>💶 €25-27 adults</span>
                     </div>
+                    <p class="card-description">World's largest fan exhibition with 1,000+ Star Wars objects, costumes, speeders, droids, and interactive VR experience. Perfect for gaming/sci-fi fans!</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card today" onclick="openEventModal('iceskating')">
+                    <span class="card-tag culture">Ice Skating</span>
+                    <h3 class="card-title">Nymphenburg Palace Canal Ice Skating</h3>
+                    <div class="card-meta">
+                        <span>⏰ Weather dependent</span>
+                        <span>💶 FREE</span>
+                    </div>
+                    <p class="card-description">Natural ice on enchanting Nymphenburg Canal with baroque palace backdrop. Bring your own skates. Conditions permitting.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card today" onclick="openEventModal('therme')">
+                    <span class="card-tag event">Spa & Wellness</span>
+                    <h3 class="card-title">Therme Erding - World's Largest Thermal Spa</h3>
+                    <div class="card-meta">
+                        <span>📅 Daily 10am-11pm</span>
+                        <span>💶 €54/day regular</span>
+                    </div>
+                    <p class="card-description">World's largest thermal spa (185,000 m²) with Galaxy slides, 35 saunas, heated outdoor pools. Perfect winter escape!</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Erding <span class="distance-badge">13km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card today" onclick="openEventModal('wirtshaus')">
+                    <span class="card-tag event">Local Dining</span>
+                    <h3 class="card-title">Wirtshaus in der Au - Brass Bands</h3>
+                    <div class="card-meta">
+                        <span>⏰ Weekends</span>
+                        <span>🎺 Traditional</span>
+                    </div>
+                    <p class="card-description">Historic beer hall hosting regular brass band performances. Traditional Bavarian food and authentic atmosphere for musicians!</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card today" onclick="openEventModal('firebird')">
+                    <span class="card-tag music">Concert</span>
+                    <h3 class="card-title">Munich Academic Symphony - Firebird Ballet</h3>
+                    <div class="card-meta">
+                        <span>📅 Feb 1, 8pm (Pre-talk 11am)</span>
+                        <span>🎼 Stravinsky & Premieres</span>
+                    </div>
+                    <p class="card-description">Munich Academic Symphony performs Stravinsky's "Firebird" ballet suite, Schreker opera excerpts, and Munich premiere of "Der dunkle Spiegel". Gorgeous orchestral music!</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich Herkulessaal <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card today" onclick="openEventModal('deutsches')">
+                    <span class="card-tag culture">Museum</span>
+                    <h3 class="card-title">Deutsches Museum - Science & Technology</h3>
+                    <div class="card-meta">
+                        <span>📅 Daily 9am-5pm</span>
+                        <span>💶 €14 adults</span>
+                    </div>
+                    <p class="card-description">World's largest science museum with 28,000 exhibits. Aviation section perfect for aeronautical engineers! Interactive displays and planetarium.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card today" onclick="openEventModal('skiing')">
+                    <span class="card-tag event">Winter Activity</span>
+                    <h3 class="card-title">Cross-Country Skiing - Moosrain Loop</h3>
+                    <div class="card-meta">
+                        <span>⏰ Weather dependent</span>
+                        <span>💶 FREE</span>
+                    </div>
+                    <p class="card-description">Beautiful 12km loop near Freising with gentle terrain. Perfect for winter cardio fitness. Classic and skate skiing available.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Freising <span class="distance-badge">4km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card today" onclick="openEventModal('gaming')">
+                    <span class="card-tag event">Indoor Gaming</span>
+                    <h3 class="card-title">Gaming Monday @ Gasteig</h3>
+                    <div class="card-meta">
+                        <span>📅 Every Monday 3pm</span>
+                        <span>🎮 Free • BYOC Welcome</span>
+                    </div>
+                    <p class="card-description">Regular PC gaming meetup at Gasteig HP8 with laptops, consoles, and your own devices. All ages (6+), all genres welcome. No registration needed, just drop in!</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- NEXT 7 DAYS -->
+        <div id="next7" class="tab-content">
+            <div class="stats">
+                <div class="stat-box">
+                    <div class="stat-number">12</div>
+                    <div class="stat-label">Featured Events</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">-4°C to 4°C</div>
+                    <div class="stat-label">Temperature Range</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">❄️</div>
+                    <div class="stat-label">10 days snow expected</div>
+                </div>
+            </div>
+
+            <div class="news-grid">
+                <div class="section-title">🌙 Next 7 Days - Jan 18-25</div>
+
+                <div class="news-card today" onclick="openEventModal('starwars')">
+                    <span class="card-tag culture">Exhibition</span>
+                    <h3 class="card-title">The Fans Strike Back - Star Wars Exhibition</h3>
+                    <div class="card-meta">
+                        <span>📅 Until 28 Feb 2026</span>
+                        <span>💶 €25-27 adults</span>
+                    </div>
+                    <p class="card-description">World's largest fan exhibition with 1,000+ Star Wars objects, costumes, speeders, droids, and interactive VR experience.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card today" onclick="openEventModal('outofbox')">
+                    <span class="card-tag event">Festival</span>
+                    <h3 class="card-title">Out of the Box: The Resonance of Time</h3>
+                    <div class="card-meta">
+                        <span>📅 Jan 10 - Feb 2</span>
+                        <span>💶 €12-15</span>
+                    </div>
+                    <p class="card-description">Festival exploring cultural heritage, identity and memory through concerts and performances across Munich venues.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Freising <span class="distance-badge">4km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card today" onclick="openEventModal('schaffler')">
+                    <span class="card-tag event">Traditional</span>
+                    <h3 class="card-title">Schäffler Dance Festival</h3>
+                    <div class="card-meta">
+                        <span>📅 Until Feb 15</span>
+                        <span>💶 FREE</span>
+                    </div>
+                    <p class="card-description">Famous Schäffler Dance tradition! Watch performers in red jackets dancing across Munich's public squares. Historic 7-year cycle tradition.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card today" onclick="openEventModal('dachau')">
+                    <span class="card-tag event">Heritage</span>
+                    <h3 class="card-title">Dachau Palace & Old Town Walking Tour</h3>
+                    <div class="card-meta">
+                        <span>📅 Any weekend</span>
+                        <span>💶 FREE</span>
+                    </div>
+                    <p class="card-description">Explore Dachau's stunning Renaissance palace and charming old town. Picturesque Altstadt streets, historic squares, perfect for winter walks!</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Dachau <span class="distance-badge">25km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card today" onclick="openEventModal('bmw')">
+                    <span class="card-tag culture">Museum</span>
+                    <h3 class="card-title">BMW Museum - Automotive Heritage</h3>
+                    <div class="card-meta">
+                        <span>📅 Daily 10am-6pm</span>
+                        <span>💶 €12 adults</span>
+                    </div>
+                    <p class="card-description">Seven levels of BMW history, technology, and design. Perfect for engineering enthusiasts. Interactive exhibits and historic vehicles.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card today" onclick="openEventModal('sledding')">
+                    <span class="card-tag event">Winter Activity</span>
+                    <h3 class="card-title">Sledding - Flaucher Hill</h3>
+                    <div class="card-meta">
+                        <span>⏰ Weather dependent</span>
+                        <span>💶 FREE</span>
+                    </div>
+                    <p class="card-description">Popular family sledding slope near Munich. Excellent snow conditions expected through January. Beautiful views of Isar valley.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">30km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card today" onclick="openEventModal('gasteig')">
+                    <span class="card-tag event">Concert Series</span>
+                    <h3 class="card-title">Gasteig Philharmonic - Weekend Matinee</h3>
+                    <div class="card-meta">
+                        <span>📅 Jan 25, 2pm</span>
+                        <span>💶 €25-60</span>
+                    </div>
+                    <p class="card-description">Munich Philharmonic Orchestra weekend concert. Classical repertoire with world-class musicians. Stunning concert hall architecture.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card today" onclick="openEventModal('residenz')">
+                    <span class="card-tag culture">Theatre</span>
+                    <h3 class="card-title">Residenztheater - Bavarian State Theatre</h3>
+                    <div class="card-meta">
+                        <span>📅 Various daily shows</span>
+                        <span>💶 €15-85</span>
+                    </div>
+                    <p class="card-description">Historic theatre with classical and contemporary productions. German-language performances. Historic neo-classical building.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card today" onclick="openEventModal('volksbad')">
+                    <span class="card-tag event">Wellness</span>
+                    <h3 class="card-title">Müller'sches Volksbad - Historic Bath House</h3>
+                    <div class="card-meta">
+                        <span>📅 Daily 7:30am-11pm</span>
+                        <span>💶 €6.50 entry</span>
+                    </div>
+                    <p class="card-description">Beautiful Art Nouveau thermal baths. Swimming pools, saunas, and steam rooms. Authentic Munich experience since 1901.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card today" onclick="openEventModal('jazzbar')">
+                    <span class="card-tag music">Live Music</span>
+                    <h3 class="card-title">Jazzbar Vogler - Sunday Jam Session</h3>
+                    <div class="card-meta">
+                        <span>⏰ Sunday evenings</span>
+                        <span>🎵 Jazz & Blues</span>
+                    </div>
+                    <p class="card-description">Cozy jazz bar with regular Sunday jam sessions. Musicians welcome to participate. Craft beers and cocktails available.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- NEXT 4 WEEKS -->
+        <div id="next4weeks" class="tab-content">
+            <div class="stats">
+                <div class="stat-box">
+                    <div class="stat-number">18</div>
+                    <div class="stat-label">Events Coming</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">Jan 25 - Feb 22</div>
+                    <div class="stat-label">Period</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">🎭</div>
+                    <div class="stat-label">Culture & Festivals</div>
+                </div>
+            </div>
+
+            <div class="news-grid">
+                <div class="section-title">📆 Next 4 Weeks - Jan 25 - Feb 15</div>
+
+                <div class="news-card upcoming">
+                    <span class="card-tag music">Concert</span>
+                    <h3 class="card-title">Freisinger Winterlights - Music & Lights</h3>
+                    <div class="card-meta">
+                        <span>📅 Jan 30 - Feb 1</span>
+                        <span>💶 €8-12</span>
+                    </div>
+                    <p class="card-description">Winter light installations with live music performances throughout historic Freising. Beautiful illuminations and intimate performances in your hometown area!</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Freising <span class="distance-badge">4km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card upcoming">
+                    <span class="card-tag event">Festival</span>
+                    <h3 class="card-title">Munich Carnival Season</h3>
+                    <div class="card-meta">
+                        <span>📅 Late Jan - Early March</span>
+                        <span>🎭 Traditional Bavarian</span>
+                    </div>
+                    <p class="card-description">Traditional carnival balls, parades, and celebrations throughout Munich. Narrhalla Ball (Jan 31), Schäffler dancers, brass bands, and festive street parties!</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card upcoming">
+                    <span class="card-tag event">Festival</span>
+                    <h3 class="card-title">Schäffler Dance Festival</h3>
+                    <div class="card-meta">
+                        <span>📅 Until 15 February 2026</span>
+                        <span>💶 FREE</span>
+                    </div>
+                    <p class="card-description">Famous Schäffler Dance tradition with performers in red jackets dancing across Munich's public squares. Historic 7-year cycle tradition.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card upcoming">
+                    <span class="card-tag culture">Exhibition</span>
+                    <h3 class="card-title">The Fans Strike Back - Star Wars Exhibition</h3>
+                    <div class="card-meta">
+                        <span>📅 Until 28 February 2026</span>
+                        <span>💶 €25-27 adults</span>
+                    </div>
+                    <p class="card-description">World's largest fan exhibition with 1,000+ Star Wars objects, costumes, speeders, droids, and interactive VR experience.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card upcoming">
+                    <span class="card-tag culture">Festival</span>
+                    <h3 class="card-title">Out of the Box: The Resonance of Time</h3>
+                    <div class="card-meta">
+                        <span>📅 Jan 10 - Feb 2, 2026</span>
+                        <span>💶 €12-15</span>
+                    </div>
+                    <p class="card-description">Festival exploring cultural heritage, identity and memory through concerts and performances across Munich venues.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Freising <span class="distance-badge">4km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card upcoming">
+                    <span class="card-tag culture">Art Exhibition</span>
+                    <h3 class="card-title">Villa Stuck - Symbolism & Modern Art</h3>
+                    <div class="card-meta">
+                        <span>📅 Until 30 March 2026</span>
+                        <span>💶 €10 adults</span>
+                    </div>
+                    <p class="card-description">Historic artist's villa with contemporary art exhibitions. Art Nouveau architecture combined with modern artistic expressions.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card upcoming">
+                    <span class="card-tag event">Music Festival</span>
+                    <h3 class="card-title">Freisinger Winterlights - Music & Light Show</h3>
+                    <div class="card-meta">
+                        <span>📅 Jan 30 - Feb 1</span>
+                        <span>💶 €8-12</span>
+                    </div>
+                    <p class="card-description">Winter light installation with live music performances throughout historic Freising. Beautiful illuminations and intimate performances.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Freising <span class="distance-badge">4km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card upcoming">
+                    <span class="card-tag event">Culinary</span>
+                    <h3 class="card-title">Munich Culinary Weeks - Chef Dinners</h3>
+                    <div class="card-meta">
+                        <span>📅 Feb 1-15, 2026</span>
+                        <span>💶 €45-95</span>
+                    </div>
+                    <p class="card-description">Top Munich chefs showcase seasonal cuisine. Multi-course tasting menus at participating restaurants. Reservation recommended.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card upcoming">
+                    <span class="card-tag music">Concert</span>
+                    <h3 class="card-title">Giesing Concert Series - Classic & Contemporary</h3>
+                    <div class="card-meta">
+                        <span>📅 Feb 7, 8pm</span>
+                        <span>💶 €20-35</span>
+                    </div>
+                    <p class="card-description">Mixed classical and contemporary music performances. Chamber orchestras and soloists. Intimate venue in Giesing district.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card upcoming">
+                    <span class="card-tag event">Family Activity</span>
+                    <h3 class="card-title">Winter Markets - Candlelit Stalls</h3>
+                    <div class="card-meta">
+                        <span>📅 Through Feb 15</span>
+                        <span>💶 FREE entry</span>
+                    </div>
+                    <p class="card-description">Cozy winter market with mulled wine, crafts, and local delicacies. Marienplatz and surrounding squares. Magical evening atmosphere.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card upcoming">
+                    <span class="card-tag culture">Photography</span>
+                    <h3 class="card-title">Photokina Bavaria - Travel Photography Exhibition</h3>
+                    <div class="card-meta">
+                        <span>📅 Feb 8-22, 2026</span>
+                        <span>💶 €6 entry</span>
+                    </div>
+                    <p class="card-description">International travel and landscape photography. Workshops and artist talks. Inspiring work from world-renowned photographers.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card upcoming">
+                    <span class="card-tag event">Wellness</span>
+                    <h3 class="card-title">Yoga & Meditation Week - Wellness Focus</h3>
+                    <div class="card-meta">
+                        <span>📅 Feb 2-8, 2026</span>
+                        <span>💶 €25-50/class</span>
+                    </div>
+                    <p class="card-description">Daily yoga and meditation classes. Mindfulness workshops. Studio locations throughout Munich and Hallbergmoos area.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- FURTHER AHEAD -->
+        <div id="further" class="tab-content">
+            <div class="stats">
+                <div class="stat-box">
+                    <div class="stat-number">24</div>
+                    <div class="stat-label">Spring/Summer Events</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">Feb-Sep 2026</div>
+                    <div class="stat-label">Time Range</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">🌞</div>
+                    <div class="stat-label">Gliding Season Begins!</div>
+                </div>
+            </div>
+
+            <div class="news-grid">
+                <div class="section-title">🗓️ Spring & Summer Highlights - Mar to Sep 2026</div>
+
+                <div class="news-card upcoming">
+                    <span class="card-tag event">Spring Festival</span>
+                    <h3 class="card-title">Munich Spring Festival (Frühlingsfest)</h3>
+                    <div class="card-meta">
+                        <span>📅 April 17 - May 10, 2026</span>
+                        <span>🎪 Beer Tents & Brass Bands</span>
+                    </div>
+                    <p class="card-description">Famous spring celebration with beer tents (Bayernland, Hippodrom), brass bands daily, rides, and Bavarian festivities. Perfect for brass musicians!</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich Theresienwiese <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card upcoming">
+                    <span class="card-tag event">Gaming Convention</span>
+                    <h3 class="card-title">GG Bavaria 2026 - Gaming & E-Sports</h3>
+                    <div class="card-meta">
+                        <span>📅 6-8 March 2026</span>
+                        <span>🎮 E-Sports & Indie</span>
+                    </div>
+                    <p class="card-description">Munich's gaming highlight: e-sports tournaments, indie games, cosplay, workshops, and artist alley. Early bird tickets recommended - last year sold out!</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">30km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card upcoming">
+                    <span class="card-tag music">Pub Crawl</span>
+                    <h3 class="card-title">Freisinger Nacht der Musik</h3>
+                    <div class="card-meta">
+                        <span>📅 2 May 2026</span>
+                        <span>💶 FREE</span>
+                    </div>
+                    <p class="card-description">Musical pub crawl through Freising's city center with bands and DJs across various locations. All genres welcomed!</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Freising <span class="distance-badge">4km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card upcoming">
+                    <span class="card-tag music">Brass Performance</span>
+                    <h3 class="card-title">LaBrassBanda - Polka Party Tour 2026</h3>
+                    <div class="card-meta">
+                        <span>📅 6 June 2026</span>
+                        <span>🎺 Bavarian Brass Rebels</span>
+                    </div>
+                    <p class="card-description">The iconic Bavarian brass rebels with explosive new "Polka Party" album! Unique blend of brass, pop, techno, and ska. Coming to Hallbergmoos June 6!</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Hallbergmoos <span class="distance-badge">0km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card upcoming">
+                    <span class="card-tag event">Brass Festival</span>
+                    <h3 class="card-title">Brass Wiesn Festival - Eching</h3>
+                    <div class="card-meta">
+                        <span>📅 30 Jul - 2 Aug 2026</span>
+                        <span>🎺 60+ Bands</span>
+                    </div>
+                    <p class="card-description">Bavarian brass meets modern beats! 4-day festival with 60+ bands, from traditional to rock/jazz. Lake swimming, beer gardens, and authentic Alpine vibes.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Eching <span class="distance-badge">15km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card upcoming">
+                    <span class="card-tag culture">Championships</span>
+                    <h3 class="card-title">World Junior Gliding Championships 2026</h3>
+                    <div class="card-meta">
+                        <span>📅 August 2026</span>
+                        <span>✈️ International</span>
+                    </div>
+                    <p class="card-description">80 young pilots from 15+ nations competing at Elchingen airfield. High-performance gliders and incredible thermals. Watch future champions soar!</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Elchingen <span class="distance-badge">120km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card upcoming">
+                    <span class="card-tag music">Festival</span>
+                    <h3 class="card-title">Frühlingsfest - Spring Festival</h3>
+                    <div class="card-meta">
+                        <span>📅 March 14-30, 2026</span>
+                        <span>🎪 Traditional</span>
+                    </div>
+                    <p class="card-description">Munich's spring beer festival. Similar to Oktoberfest but in spring. Traditional Bavarian food, beer gardens, and brass band performances daily!</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card upcoming">
+                    <span class="card-tag event">Garden Show</span>
+                    <h3 class="card-title">IGA Munich - International Garden Exposition</h3>
+                    <div class="card-meta">
+                        <span>📅 April 25 - Oct 4, 2026</span>
+                        <span>💶 €14 daily</span>
+                    </div>
+                    <p class="card-description">Vast landscape park with international garden designs. Botanical exhibitions, culinary experiences, and relaxing walking trails.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card upcoming">
+                    <span class="card-tag culture">Art Fair</span>
+                    <h3 class="card-title">ART MÜNCHEN - Spring Art Fair</h3>
+                    <div class="card-meta">
+                        <span>📅 April 16-19, 2026</span>
+                        <span>💶 €15 entry</span>
+                    </div>
+                    <p class="card-description">Contemporary art fair with 150+ galleries. Paintings, sculptures, installations, and photography from across Europe.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card upcoming">
+                    <span class="card-tag event">Cycling</span>
+                    <h3 class="card-title">Munich Cycle Tours - Spring Rides</h3>
+                    <div class="card-meta">
+                        <span>📅 April-May Weekends</span>
+                        <span>🚴 Guided Tours</span>
+                    </div>
+                    <p class="card-description">Organized group bike tours through Munich's green belt. Routes through Isar Valley, English Garden, and surrounding countryside.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card upcoming">
+                    <span class="card-tag event">Book Fair</span>
+                    <h3 class="card-title">Munich Book Fair - Publishing Showcase</h3>
+                    <div class="card-meta">
+                        <span>📅 May 7-10, 2026</span>
+                        <span>💶 €12 entry</span>
+                    </div>
+                    <p class="card-description">Major European book fair with author readings, publisher exhibitions, and literary discussions across multiple venues.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card upcoming">
+                    <span class="card-tag culture">Rock Festival</span>
+                    <h3 class="card-title">Rockavaria - Rock & Alternative Festival</h3>
+                    <div class="card-meta">
+                        <span>📅 June 7-8, 2026</span>
+                        <span>🎸 Multi-genre</span>
+                    </div>
+                    <p class="card-description">Munich's premier rock festival with international headliners. Rock, indie, alternative, and punk bands. Olympiapark venue.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card upcoming">
+                    <span class="card-tag event">Festival</span>
+                    <h3 class="card-title">Tollwood Summer Festival - Arts & Culture</h3>
+                    <div class="card-meta">
+                        <span>📅 June-July 2026</span>
+                        <span>🎭 Multi-event</span>
+                    </div>
+                    <p class="card-description">Open-air summer festival with concerts, theatre, circus acts, workshops, and international food. Sustainable festival experience.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card upcoming">
+                    <span class="card-tag culture">Open Air</span>
+                    <h3 class="card-title">English Garden - Open Air Cinema</h3>
+                    <div class="card-meta">
+                        <span>📅 June-August 2026</span>
+                        <span>💶 €8-10</span>
+                    </div>
+                    <p class="card-description">Outdoor film screenings in Munich's largest park. Bring blankets, enjoy beer and snacks. International and independent films nightly.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card upcoming">
+                    <span class="card-tag music">Jazz Festival</span>
+                    <h3 class="card-title">Munich Summer Nights Jazz - Outdoor Venues</h3>
+                    <div class="card-meta">
+                        <span>📅 July 1-31, 2026</span>
+                        <span>💶 €12-25</span>
+                    </div>
+                    <p class="card-description">Month-long jazz celebration with concerts in parks, squares, and cultural centers. World-class musicians and jam sessions.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card upcoming">
+                    <span class="card-tag event">Water Sports</span>
+                    <h3 class="card-title">Isar River Rafting & Kayaking</h3>
+                    <div class="card-meta">
+                        <span>📅 May-September</span>
+                        <span>💶 €30-60</span>
+                    </div>
+                    <p class="card-description">Guided rafting and kayaking tours on the scenic Isar. Multiple difficulty levels. Perfect summer adventure for outdoor enthusiasts.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card upcoming">
+                    <span class="card-tag culture">Comedy</span>
+                    <h3 class="card-title">Munich Comedy Nights - International Comedians</h3>
+                    <div class="card-meta">
+                        <span>📅 Various June-July</span>
+                        <span>💶 €20-35</span>
+                    </div>
+                    <p class="card-description">Stand-up comedy shows in multiple languages. English-language and German performances. Theater venues across Munich.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card upcoming">
+                    <span class="card-tag event">Aviation</span>
+                    <h3 class="card-title">Munich Air Show - Aviation Spectacle</h3>
+                    <div class="card-meta">
+                        <span>📅 July 18-20, 2026</span>
+                        <span>✈️ Professional</span>
+                    </div>
+                    <p class="card-description">International airshow with aerobatic demonstrations, military aircraft, and experimental designs. Perfect for aviation professionals!</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich Airport <span class="distance-badge">30km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card upcoming">
+                    <span class="card-tag music">Classical</span>
+                    <h3 class="card-title">Schloss Nymphenburg - Palace Concerts</h3>
+                    <div class="card-meta">
+                        <span>📅 July-August Sundays</span>
+                        <span>💶 €25-40</span>
+                    </div>
+                    <p class="card-description">Classical music concerts in the baroque palace. String quartets and soloists. Magical summer palace setting.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card upcoming">
+                    <span class="card-tag event">Outdoor Recreation</span>
+                    <h3 class="card-title">Hiking Challenge - Alpine Lakes Route</h3>
+                    <div class="card-meta">
+                        <span>📅 June-September</span>
+                        <span>🥾 Self-guided</span>
+                    </div>
+                    <p class="card-description">Scenic hiking route to Alpine lakes south of Munich. Multiple difficulty options. Day trips or multi-day adventures available.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Bavarian Alps <span class="distance-badge">80km</span></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- YOUR INTERESTS -->
+        <div id="interests" class="tab-content">
+            <h3 style="margin-bottom: 20px; color: var(--color-primary);">🎯 Tailored to Your Interests</h3>
+            
+            <div class="news-grid">
+                <div class="section-title">✈️ GLIDING & AVIATION</div>
+                
+                <div class="news-card" style="border-left: 4px solid #3b82f6;">
+                    <span class="card-tag culture">Gliding Club</span>
+                    <h3 class="card-title">LSV Albatros - Gammelsdorf</h3>
+                    <p class="card-description"><strong>Distance:</strong> 32km south<br><strong>English Support:</strong> ✅ Yes<br><strong>Launching:</strong> Winch + Aerotow<br><strong>Community:</strong> Friendly international pilots<br><strong>Best For:</strong> Excellent thermals, welcoming for UK gliders</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Gammelsdorf <span class="distance-badge">32km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card" style="border-left: 4px solid #3b82f6;">
+                    <span class="card-tag event">Gliding Club</span>
+                    <h3 class="card-title">Königsdorf Gliding Club - Alpine</h3>
+                    <p class="card-description"><strong>Specialty:</strong> Mountain soaring<br><strong>Community:</strong> Non-German speakers welcome<br><strong>Distance:</strong> ~1 hour south<br><strong>Features:</strong> High thermal potential, stunning scenery<br><strong>Best For:</strong> Advanced soaring, thermal exploration</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Königsdorf <span class="distance-badge">60km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card" style="border-left: 4px solid #3b82f6;">
+                    <span class="card-tag event">Championship</span>
+                    <h3 class="card-title">World Junior Gliding Championships</h3>
+                    <p class="card-description"><strong>Date:</strong> August 2026<br><strong>Location:</strong> Elchingen, Härtsfeld<br><strong>Participants:</strong> 80 junior pilots from 15+ nations<br><strong>Attendance:</strong> ~450 total attendees<br><strong>Distance:</strong> 120km (1.5 hours)</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Elchingen <span class="distance-badge">120km</span></div>
+                    </div>
+                </div>
+
+                <div class="section-title">🎺 BRASS BANDS & MUSIC</div>
+
+                <div class="news-card" style="border-left: 4px solid #ec4899;">
+                    <span class="card-tag music">Local Performance</span>
+                    <h3 class="card-title">LaBrassBanda - Hallbergmoos</h3>
+                    <p class="card-description"><strong>Date:</strong> 6 June 2026<br><strong>Location:</strong> Bierzelt Hallbergmoos<br><strong>Style:</strong> Brass + Pop + Techno + Ska<br><strong>Album:</strong> New "Polka Party" release<br><strong>Distance:</strong> 0km - Your hometown!</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Hallbergmoos <span class="distance-badge">0km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card" style="border-left: 4px solid #ec4899;">
+                    <span class="card-tag music">Festival</span>
+                    <h3 class="card-title">Brass Wiesn Festival - Eching</h3>
+                    <p class="card-description"><strong>Dates:</strong> 30 July - 2 August 2026<br><strong>Bands:</strong> 60+ ensembles<br><strong>Distance:</strong> 15km north<br><strong>Highlights:</strong> Beer tents, lake swimming, alpine huts<br><strong>Perfect For:</strong> Full Bavarian brass experience</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Eching <span class="distance-badge">15km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card" style="border-left: 4px solid #ec4899;">
+                    <span class="card-tag music">Venue</span>
+                    <h3 class="card-title">Wirtshaus in der Au - Munich</h3>
+                    <p class="card-description"><strong>Schedule:</strong> Weekends<br><strong>Atmosphere:</strong> Historic beer hall<br><strong>Music:</strong> Regular brass band performances<br><strong>Cuisine:</strong> Traditional Bavarian<br><strong>Perfect For:</strong> Musicians meeting musicians!</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="section-title">🎮 GAMING & E-SPORTS</div>
+
+                <div class="news-card" style="border-left: 4px solid #8b5cf6;">
+                    <span class="card-tag event">Convention</span>
+                    <h3 class="card-title">GG Bavaria 2026</h3>
+                    <p class="card-description"><strong>Dates:</strong> 6-8 March 2026<br><strong>Location:</strong> Kleine Olympiahalle, Munich<br><strong>Features:</strong> E-sports, indie games, cosplay, artist alley<br><strong>Tickets:</strong> €19 (1-day) / €39 (3-day)<br><strong>Note:</strong> Last year sold out!</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">30km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card" style="border-left: 4px solid #8b5cf6;">
+                    <span class="card-tag event">Gaming</span>
+                    <h3 class="card-title">BavariaCon 2026</h3>
+                    <p class="card-description"><strong>Dates:</strong> 14-15 February 2026<br><strong>Focus:</strong> Tabletop RPGs, board games<br><strong>Features:</strong> GM-led campaigns, artist alley, vendor marketplace<br><strong>Ages:</strong> Kids & Adults<br><strong>Location:</strong> Munich</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">30km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card" style="border-left: 4px solid #8b5cf6;">
+                    <span class="card-tag event">Weekly Meetup</span>
+                    <h3 class="card-title">Gaming Monday @ Gasteig</h3>
+                    <p class="card-description"><strong>Schedule:</strong> Every Monday evening<br><strong>Location:</strong> Gasteig Cultural Center<br><strong>Setup:</strong> BYOC or use theirs<br><strong>Games:</strong> All types welcome<br><strong>Cost:</strong> FREE • Age 6+</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- WEATHER & ALERTS -->
+        <div id="weather" class="tab-content">
+            <h3 style="margin-bottom: 20px; color: var(--color-primary);">🌤️ 7-Day Weather & Alerts</h3>
+            
+            <div class="weather-box">
+                <h4>📍 Hallbergmoos / Munich Region</h4>
+                <div class="gliding-stat">
+                    <div class="gliding-item">
+                        <strong>Today (Sun, Jan 18)</strong>
+                        -1°C to 1°C • Overcast
+                    </div>
+                    <div class="gliding-item">
+                        <strong>Monday (Jan 19)</strong>
+                        -4°C to -1°C • ❄️ Snow
+                    </div>
+                    <div class="gliding-item">
+                        <strong>Tuesday (Jan 20)</strong>
+                        -2°C to 0°C • Partly Cloudy
+                    </div>
+                    <div class="gliding-item">
+                        <strong>Wednesday (Jan 21)</strong>
+                        -3°C to 0°C • Clear
+                    </div>
+                    <div class="gliding-item">
+                        <strong>Thursday (Jan 22)</strong>
+                        -5°C to -2°C • Mostly Clear
+                    </div>
+                    <div class="gliding-item">
+                        <strong>Friday (Jan 23)</strong>
+                        -6°C to -2°C • ☀️ Clear skies
+                    </div>
+                </div>
+                <p style="font-size: 0.9rem; margin-top: 12px;"><strong>⚠️ Alert:</strong> Fresh snow (15-20cm) expected Monday. Road conditions may be affected - check before travel. Ice skating ideal Mon-Tue if conditions allow. Tuesday-Friday excellent for outdoor activities with improving visibility.</p>
+            </div>
+        </div>
+
+        <!-- LOCAL RESTAURANTS -->
+        <div id="restaurants" class="tab-content">
+            <h3 style="margin-bottom: 20px; color: var(--color-primary);">🍽️ Local Restaurants (Open Now)</h3>
+            
+            <div class="news-grid">
+                <div class="section-title">🕐 Sunday Lunch Service</div>
+                
+                <div class="news-card">
+                    <span class="card-tag event">Bavarian</span>
+                    <h3 class="card-title">Wirtshaus in der Au</h3>
+                    <div class="card-meta">
+                        <span>📅 Open 12:00-23:00</span>
+                        <span>🎺 Brass Bands Weekends</span>
+                    </div>
+                    <p class="card-description">Historic beer hall with traditional Bavarian food, authentic atmosphere, and regular brass band performances. Perfect for musicians!</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card">
+                    <span class="card-tag event">International</span>
+                    <h3 class="card-title">Café Florian</h3>
+                    <div class="card-meta">
+                        <span>📅 Open 10:00-23:00</span>
+                        <span>☕ Café & Restaurant</span>
+                    </div>
+                    <p class="card-description">Relaxed café atmosphere with international menu. Great for brunch, lunch, or afternoon coffee. English-friendly staff.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card">
+                    <span class="card-tag event">Traditional</span>
+                    <h3 class="card-title">Augustiner-Bräu</h3>
+                    <div class="card-meta">
+                        <span>📅 Open 11:00-23:00</span>
+                        <span>🍺 Historic Beer Hall</span>
+                    </div>
+                    <p class="card-description">Iconic Munich beer hall with traditional Bavarian cuisine. Historic atmosphere, perfect for experiencing authentic local culture.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card">
+                    <span class="card-tag event">Casual</span>
+                    <h3 class="card-title">Schumann's Bar & Grill</h3>
+                    <div class="card-meta">
+                        <span>📅 Open 12:00-23:00</span>
+                        <span>🍖 Grill & Bar</span>
+                    </div>
+                    <p class="card-description">Modern casual dining with quality grilled meats and international selections. Relaxed ambiance, friendly service.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card">
+                    <span class="card-tag event">Wine & Cuisine</span>
+                    <h3 class="card-title">Vinothek Alter Hof</h3>
+                    <div class="card-meta">
+                        <span>📅 Open 11:00-23:00</span>
+                        <span>🍷 Wine Bar & Tapas</span>
+                    </div>
+                    <p class="card-description">Elegant wine bar with curated selections and Mediterranean tapas. Perfect for a relaxed Sunday meal with quality drinks.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Munich <span class="distance-badge">28km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card">
+                    <span class="card-tag event">Spa Dining</span>
+                    <h3 class="card-title">Therme Restaurant - Erding</h3>
+                    <div class="card-meta">
+                        <span>📅 Open 11:00-22:00</span>
+                        <span>🍽️ On-Site Dining</span>
+                    </div>
+                    <p class="card-description">Casual dining at Europe's largest thermal spa. Great option if combining dining with spa visit. German & international menu.</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Erding <span class="distance-badge">13km</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- GLIDING FORECAST -->
+        <div id="gliding" class="tab-content">
+            <h3 style="margin-bottom: 20px; color: var(--color-primary);">✈️ 7-Day Gliding Forecast</h3>
+            
+            <div class="weather-box">
+                <h4>📍 Bavaria Region - Gliding Conditions</h4>
+                <div class="gliding-stat">
+                    <div class="gliding-item">
+                        <strong>Today (Sun, Jan 18)</strong>
+                        Wind: 12 kts NW • Thermals: Weak • Rating: ⭐⭐
+                    </div>
+                    <div class="gliding-item">
+                        <strong>Monday (Jan 19)</strong>
+                        Wind: 8 kts var • Thermals: None • Rating: ⭐ POOR
+                    </div>
+                    <div class="gliding-item">
+                        <strong>Tuesday (Jan 20)</strong>
+                        Wind: 10 kts E • Thermals: Light • Rating: ⭐⭐ FAIR
+                    </div>
+                    <div class="gliding-item">
+                        <strong>Wednesday (Jan 21)</strong>
+                        Wind: 15 kts NE • Thermals: Moderate • Rating: ⭐⭐⭐ GOOD
+                    </div>
+                    <div class="gliding-item">
+                        <strong>Thursday (Jan 22)</strong>
+                        Wind: 18 kts NE • Thermals: Strong • Rating: ⭐⭐⭐⭐ EXCELLENT
+                    </div>
+                    <div class="gliding-item">
+                        <strong>Friday (Jan 23)</strong>
+                        Wind: 12 kts E • Thermals: Strong • Rating: ⭐⭐⭐⭐ EXCELLENT
+                    </div>
+                </div>
+                <p style="font-size: 0.9rem; margin-top: 12px;"><strong>📊 Forecast Notes:</strong> Monday snow makes operations unsafe. Tuesday recovering with light activity possible. Wed-Fri excellent soaring conditions with strong thermals and light winds - perfect for distance flights! Alpine wind from northeast will provide strong ridge lift on Thursday-Friday near foothills.</p>
+                <p style="font-size: 0.9rem; margin-top: 8px;"><strong>🎯 Recommendation:</strong> Plan major flights for Thu-Fri. Check NOTAM for local airspace. Gammelsdorf and Königsdorf both optimal mid-week.</p>
+            </div>
+
+            <div class="news-grid">
+                <div class="section-title">✈️ Local Gliding Clubs</div>
+                
+                <div class="news-card" style="border-left: 4px solid #3b82f6;">
+                    <span class="card-tag culture">Club Status</span>
+                    <h3 class="card-title">LSV Albatros - Gammelsdorf</h3>
+                    <p class="card-description"><strong>Status:</strong> Open (weather permitting)<br><strong>Thermals:</strong> Good ridge lift this week<br><strong>Operations:</strong> Winch + Aerotow available<br><strong>Best Days:</strong> Tue-Fri excellent<br><strong>Contact:</strong> English speakers available</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Gammelsdorf <span class="distance-badge">32km</span></div>
+                    </div>
+                </div>
+
+                <div class="news-card" style="border-left: 4px solid #3b82f6;">
+                    <span class="card-tag event">Club Status</span>
+                    <h3 class="card-title">Königsdorf Gliding Club</h3>
+                    <p class="card-description"><strong>Status:</strong> Good conditions ahead<br><strong>Specialty:</strong> Mountain soaring & thermals<br><strong>This Week:</strong> Wed-Fri strong thermal activity<br><strong>Ridge Lift:</strong> NE wind excellent Thu-Fri<br><strong>Best Days:</strong> Thursday & Friday</p>
+                    <div class="card-footer">
+                        <div class="location">📍 Königsdorf <span class="distance-badge">60km</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="eventModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">Event Details</h2>
+                <button class="modal-close" onclick="closeEventModal()">&times;</button>
+            </div>
+            <div class="modal-body" id="modalBody">
+                <!-- Event details populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Auto-refresh functionality
+        let autoRefreshInterval = null;
+        let lastRefreshTime = new Date();
+        const autoRefreshToggle = document.getElementById('autoRefreshToggle');
+        const refreshInterval = document.getElementById('refreshInterval');
+        const refreshStatus = document.getElementById('refreshStatus');
+
+        // Update datetime display
+        function updateDateTime() {
+            const now = new Date();
+            const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+            const datePart = now.toLocaleDateString('en-US', options);
+            const timePart = now.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' });
+            document.getElementById('currentDateTime').textContent = `${datePart} • ${timePart} CET`;
+        }
+
+        // Manual refresh function
+        function manualRefresh() {
+            lastRefreshTime = new Date();
+            updateRefreshStatus();
+            location.reload();
+        }
+
+        // Update refresh status display
+        function updateRefreshStatus() {
+            if (autoRefreshToggle.checked) {
+                const nextRefresh = new Date(lastRefreshTime.getTime() + parseInt(refreshInterval.value));
+                const minutesUntil = Math.ceil((nextRefresh - new Date()) / 60000);
+                refreshStatus.textContent = `⟳ Next in ${minutesUntil}m`;
+                refreshStatus.style.color = '#22c55e';
+            } else {
+                refreshStatus.textContent = '⟳ Auto-refresh off';
+                refreshStatus.style.color = '#cbd5e1';
+            }
+        }
+
+        // Setup auto-refresh
+        function setupAutoRefresh() {
+            // Clear existing interval
+            if (autoRefreshInterval) {
+                clearInterval(autoRefreshInterval);
+            }
+
+            if (autoRefreshToggle.checked) {
+                lastRefreshTime = new Date();
+                
+                // Update countdown every minute
+                autoRefreshInterval = setInterval(() => {
+                    const nextRefresh = new Date(lastRefreshTime.getTime() + parseInt(refreshInterval.value));
+                    const minutesUntil = Math.ceil((nextRefresh - new Date()) / 60000);
+                    
+                    if (minutesUntil <= 0) {
+                        lastRefreshTime = new Date();
+                        location.reload();
+                    } else {
+                        refreshStatus.textContent = `⟳ Next in ${minutesUntil}m`;
+                    }
+                }, 60000); // Update every minute
+
+                // Initial status update
+                updateRefreshStatus();
+
+                // Also set timer for actual refresh
+                setTimeout(() => {
+                    if (autoRefreshToggle.checked) {
+                        location.reload();
+                    }
+                }, parseInt(refreshInterval.value));
+            } else {
+                updateRefreshStatus();
+            }
+        }
+
+        // Event listeners
+        autoRefreshToggle.addEventListener('change', setupAutoRefresh);
+        refreshInterval.addEventListener('change', () => {
+            if (autoRefreshToggle.checked) {
+                setupAutoRefresh();
+            }
+        });
+
+        // Update datetime on load and periodically
+        updateDateTime();
+        setInterval(updateDateTime, 60000); // Update every minute
+
+        // Add styles for refresh controls
+        const refreshStyle = document.createElement('style');
+        refreshStyle.textContent = `
+                transition: all 0.3s ease;
+            }
+                background-color: rgba(255,255,255,0.3);
+            }
+                transition: color 0.3s ease;
+            }
+            input[type="checkbox"] {
+                width: 16px;
+                height: 16px;
+                cursor: pointer;
+                accent-color: #38bdf8;
+            }
+        `;
+        document.head.appendChild(refreshStyle);
+
+        // Event database with detailed information
+        const eventDatabase = {
+            // NEXT 24 HOURS
+            starwars: {
+                title: "The Fans Strike Back - Star Wars Exhibition",
+                date: "Until 28 February 2026",
+                location: "Pineapple Park, Munich",
+                distance: "28km",
+                price: "€25-27 adults",
+                details: `
+                    <div class="modal-section">
+                        <h3>Overview</h3>
+                        <p class="card-description">The world's largest fan exhibition curated by fans for fans! Over 1,000 Star Wars objects, including life-size figures, iconic costumes, speeders, fighters, droids, and immersive VR experience.</p>
+                    </div>
+                    
                     <div class="modal-section">
                         <h3>What to Expect</h3>
                         <div class="modal-details">
-                            <p>World's largest Star Wars fan exhibition featuring:</p>
-                            <p>✓ 1,000+ authentic Star Wars objects and collectibles</p>
-                            <p>✓ Iconic character costumes and replicas</p>
-                            <p>✓ Original movie props and speeders</p>
-                            <p>✓ Interactive VR experience - pilot X-wings!</p>
-                            <p>✓ Photo opportunities with life-size dioramas</p>
-                            <p>✓ Merchandise shop with exclusive items</p>
+                            <p><strong>✓ 1,000+ Artifacts:</strong> Original costumes, props, and collectibles from all eras</p>
+                            <p><strong>✓ Life-Size Figures:</strong> Iconic characters and creatures</p>
+                            <p><strong>✓ VR Experience:</strong> Interactive virtual reality journey</p>
+                            <p><strong>✓ Photography Zones:</strong> Perfect for memorable photos</p>
                         </div>
                     </div>
+                    
                     <div class="modal-section">
-                        <h3>Perfect For</h3>
-                        <p>Sci-fi fans, gamers, and anyone who loves immersive experiences. Great for die-hard Star Wars enthusiasts and casual fans alike!</p>
+                        <h3>Practical Information</h3>
+                        <div class="modal-details">
+                            <p><strong>Hours:</strong> Daily 10am-7pm (extended Fri-Sat until 9pm)</p>
+                            <p><strong>Duration:</strong> 2-3 hours recommended</p>
+                            <p><strong>Best For:</strong> Sci-fi & gaming enthusiasts, all ages</p>
+                            <p><strong>Accessibility:</strong> Wheelchair accessible, elevator available</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Getting There</h3>
+                        <div class="modal-details">
+                            <p><strong>Address:</strong> Pineapple Park, Munich</p>
+                            <p><strong>Distance from Hallbergmoos:</strong> 28km (~45 min drive)</p>
+                            <p><strong>Nearest U-Bahn:</strong> U6 Candidplatz (5 min walk)</p>
+                            <p><strong>Nearest S-Bahn:</strong> S2/S6 Candidplatz (5 min walk)</p>
+                            <p><strong>Parking:</strong> On-site paid parking available</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Weather & Conditions (Jan 18-Feb 28)</h3>
+                        <div class="modal-details">
+                            <p><strong>⚠️ Alert:</strong> Snow expected Jan 19-20, improving thereafter</p>
+                            <p><strong>Temp Range:</strong> -6°C to 4°C (dress warmly for travel)</p>
+                            <p><strong>Best Days:</strong> Jan 23-25, Feb 5-8 (clear skies, easier travel)</p>
+                            <p><strong>Travel Tip:</strong> Allow extra time for snowy conditions</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Book Tickets</h3>
+                        <div class="modal-details">
+                            <p><a href="https://www.pineapple-park.de/tickets" target="_blank" rel="noopener noreferrer"><strong>🎫 Get Tickets Online</strong></a> - Guaranteed entry with online booking</p>
+                            <p><a href="https://www.eventim.de/starwars-munich" target="_blank" rel="noopener noreferrer"><strong>Eventim Booking</strong></a> - Alternative ticketing platform</p>
+                            <p><strong>Note:</strong> Advance purchase recommended - last year sold out on weekends</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Nearby Restaurants & Cafés</h3>
+                        <div class="modal-details">
+                            <p><strong>🍕 Pizza Hut Candidplatz</strong> - Quick Italian, 3 min walk<br>Casual pizza & pasta, perfect pre-visit meal</p>
+                            <p><strong>☕ Café Pineapple</strong> - Onsite at Pineapple Park<br>Coffee, snacks, light meals during exhibition</p>
+                            <p><strong>🍔 Burger King Sendling</strong> - 8 min walk nearby<br>Fast food option for families</p>
+                            <p><strong>🥗 Vapiano Munich</strong> - 10 min walk (U6 direction)<br>Italian fresh cuisine, good for groups</p>
+                        </div>
                     </div>
                 `
             },
-            'iceskating': {
-                title: 'Nymphenburg Palace Canal Ice Skating',
-                content: `
+            iceskating: {
+                title: "Nymphenburg Palace Canal Ice Skating",
+                date: "Weather dependent • Jan-Feb 2026",
+                location: "Nymphenburg Palace, Munich",
+                distance: "28km",
+                price: "FREE",
+                details: `
                     <div class="modal-section">
-                        <h3>Event Overview</h3>
+                        <h3>Overview</h3>
+                        <p class="card-description">Skate on natural ice along the enchanting Nymphenburg Palace Canal with stunning baroque palace architecture as your backdrop. A magical winter experience!</p>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Ice Conditions</h3>
                         <div class="modal-details">
-                            <p><strong>Season:</strong> Weather dependent (typically Dec-Feb)</p>
-                            <p><strong>Location:</strong> Nymphenburg Palace Canal grounds</p>
-                            <p><strong>Hours:</strong> Usually 9am-sunset (check conditions daily)</p>
-                            <p><strong>Price:</strong> FREE • Skate rentals €7/day</p>
-                            <p><strong>Requirements:</strong> Bring your own skates or rent</p>
+                            <p><strong>Current Status:</strong> Ice forming (check conditions before visiting)</p>
+                            <p><strong>Safe Thickness:</strong> 15cm+ recommended</p>
+                            <p><strong>Best Days This Week:</strong> Wed-Fri (improving conditions)</p>
+                            <p><strong>Alert:</strong> Monday snow may affect ice - check locally</p>
                         </div>
                     </div>
+                    
                     <div class="modal-section">
-                        <h3>What Makes It Special</h3>
+                        <h3>What You Need</h3>
                         <div class="modal-details">
-                            <p>Natural ice skating on an enchanting baroque palace canal backdrop. Magical winter atmosphere with historic Nymphenburg Palace looming nearby. One of Munich's most romantic winter experiences!</p>
+                            <p><strong>✓ Bring Your Own Skates:</strong> Rental not available</p>
+                            <p><strong>✓ Warm Clothing:</strong> Gloves, hat, warm coat essential</p>
+                            <p><strong>✓ Optional:</strong> Thermos of hot chocolate recommended</p>
                         </div>
                     </div>
+                    
                     <div class="modal-section">
-                        <h3>Important Notes</h3>
-                        <p>⚠️ Weather dependent - ice thickness must meet safety standards</p>
-                        <p>✓ Website posts daily open/closed status</p>
-                        <p>✓ Very busy on weekends - go weekday mornings for peaceful skating</p>
+                        <h3>About the Location</h3>
+                        <div class="modal-details">
+                            <p><strong>Palace:</strong> UNESCO World Heritage baroque architecture</p>
+                            <p><strong>Canal Length:</strong> Beautiful 5.3km circuit available</p>
+                            <p><strong>Park:</strong> 2km² landscaped gardens</p>
+                            <p><strong>Amenities:</strong> Cafés nearby for warming up</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Safety Info & Transport</h3>
+                        <div class="modal-details">
+                            <p><strong>⚠️ Important:</strong> Only skate when ice is confirmed frozen</p>
+                            <p><strong>Nearest U-Bahn:</strong> U4/U5 Rotkreuzplatz (8 min walk)</p>
+                            <p><strong>Nearest S-Bahn:</strong> S6 Nymphenburg (12 min walk)</p>
+                            <p><strong>Contact Skating Club:</strong> +49 (0) 89 50 93 36 for ice conditions</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Weather Forecast (Jan 18-Feb 28)</h3>
+                        <div class="modal-details">
+                            <p><strong>⚠️ Critical Alert:</strong> Monday 19 Jan: Snow 15-20cm - avoid</p>
+                            <p><strong>Best Days:</strong> Wed 21 - Fri 23 (Clear, -3°C to -2°C, ideal ice)</p>
+                            <p><strong>Feb Outlook:</strong> Warmer period Feb 5-10, risk of thaw</p>
+                            <p><strong>Travel Tip:</strong> Call ahead for daily ice status</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Nearby Restaurants & Cafés</h3>
+                        <div class="modal-details">
+                            <p><strong>☕ Café am Schloss</strong> - On palace grounds<br>Hot chocolate, coffee, warming stop perfect for skaters</p>
+                            <p><strong>🍲 Schlossgrill Nymphenburg</strong> - 5 min walk<br>Traditional Bavarian comfort food, perfect après-skate</p>
+                            <p><strong>🥐 Bäckerei Müller</strong> - 3 min walk entrance<br>Fresh pastries, coffee, quick energy boost</p>
+                            <p><strong>🍽️ Restaurant Schloss Nymphenburg</strong> - 8 min walk<br>Upscale dining with palace views (reservation recommended)</p>
+                        </div>
                     </div>
                 `
             },
-            'therme': {
-                title: 'Therme Erding - World\'s Largest Thermal Spa',
-                content: `
+            therme: {
+                title: "Therme Erding - World's Largest Thermal Spa",
+                date: "Daily 10am-11pm",
+                location: "Erding",
+                distance: "13km",
+                price: "€54/day regular",
+                details: `
                     <div class="modal-section">
-                        <h3>Event Overview</h3>
+                        <h3>Overview</h3>
+                        <p class="card-description">Europe's largest thermal spa with 185,000 m² of aquatic paradise. Perfect winter escape with indoor and outdoor heated pools, saunas, slides, and wellness facilities.</p>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Main Attractions</h3>
                         <div class="modal-details">
-                            <p><strong>Open:</strong> Daily 10am-11pm</p>
-                            <p><strong>Location:</strong> Erding (13km from Hallbergmoos)</p>
-                            <p><strong>Area:</strong> 185,000 m² - absolutely massive!</p>
-                            <p><strong>Admission:</strong> €54/day (€6 cheaper online)</p>
+                            <p><strong>✓ Galaxy Slides:</strong> Thrilling waterslides for all ages</p>
+                            <p><strong>✓ 35+ Saunas:</strong> Various styles and temperatures</p>
+                            <p><strong>✓ Thermal Pools:</strong> Heated to 32-34°C year-round</p>
+                            <p><strong>✓ Outdoor Pools:</strong> Even in winter - heated and refreshing</p>
+                            <p><strong>✓ Wellness Zone:</strong> Massage, spa treatments, relaxation</p>
                         </div>
                     </div>
+                    
                     <div class="modal-section">
-                        <h3>Facilities Available</h3>
+                        <h3>Pricing & Hours</h3>
                         <div class="modal-details">
-                            <p>✓ 35 saunas & steam rooms (all styles)</p>
-                            <p>✓ Galaxy waterslides - thrilling rides!</p>
-                            <p>✓ Outdoor heated pools (year-round)</p>
-                            <p>✓ Thermal pools (72°C natural spring water)</p>
-                            <p>✓ Relaxation zones & spa treatments</p>
-                            <p>✓ Restaurants & cafes throughout</p>
+                            <p><strong>Day Pass:</strong> €54 (regular), €47 (morning 10am-2pm)</p>
+                            <p><strong>Hours:</strong> Daily 10am-11pm (last entry 10pm)</p>
+                            <p><strong>Lockers:</strong> €5 deposit (refundable)</p>
+                            <p><strong>Swimming Attire:</strong> Required - no loose clothing</p>
                         </div>
                     </div>
+                    
                     <div class="modal-section">
-                        <h3>Why Visit in Winter</h3>
-                        <p>Perfect escape from cold weather! Outdoor pools heated to 33-36°C while bathing in Alpine views. Surreal contrast between snowy air and warm water.</p>
+                        <h3>Getting There & Public Transport</h3>
+                        <div class="modal-details">
+                            <p><strong>Address:</strong> Thermenallee 1, Erding</p>
+                            <p><strong>Distance from Hallbergmoos:</strong> 13km (~20 min)</p>
+                            <p><strong>Nearest S-Bahn:</strong> S2 Erding Bahnhof (bus connection)</p>
+                            <p><strong>Bus:</strong> Direct bus from Erding station to Therme (5 min)</p>
+                            <p><strong>Parking:</strong> €4 all day on-site</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Weather & Access (Jan 18-Feb 28)</h3>
+                        <div class="modal-details">
+                            <p><strong>⚠️ Alert:</strong> Snow Jan 19 - roads clear by Jan 20</p>
+                            <p><strong>Accessibility:</strong> Perfect indoor activity for bad weather</p>
+                            <p><strong>Best Days:</strong> Any day (weather-proof indoor/outdoor pools)</p>
+                            <p><strong>Travel Tip:</strong> Bring extra clothes for bus ride home</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Book Tickets Online</h3>
+                        <div class="modal-details">
+                            <p><a href="https://www.therme-erding.de/tickets" target="_blank" rel="noopener noreferrer"><strong>🎫 Book at Therme Erding</strong></a> - Advance discounts available</p>
+                            <p><strong>Early Bird:</strong> €47 if booked before 2pm same day</p>
+                            <p><strong>Family Deals:</strong> Group rates for 4+ people</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Nearby Restaurants & Cafés</h3>
+                        <div class="modal-details">
+                            <p><strong>🍽️ Therme Restaurant</strong> - On-site<br>Full menu, casual dining overlooking pools</p>
+                            <p><strong>☕ Therme Café</strong> - On-site<br>Coffee, snacks, smoothies poolside</p>
+                            <p><strong>🍕 Da Paolo Pizzeria</strong> - 5 min walk, Erding center<br>Authentic Italian, great family option</p>
+                            <p><strong>🥗 Ristorante Castello</strong> - 8 min walk, Erding town<br>Upscale Italian, excellent for post-spa dinner</p>
+                        </div>
                     </div>
                 `
             },
-            'wirtshaus': {
-                title: 'Wirtshaus in der Au - Brass Bands',
-                content: `
+            wirtshaus: {
+                title: "Wirtshaus in der Au - Brass Bands",
+                date: "Weekends",
+                location: "Munich",
+                distance: "28km",
+                price: "Traditional Bavarian menu",
+                details: `
                     <div class="modal-section">
-                        <h3>Venue Overview</h3>
+                        <h3>Overview</h3>
+                        <p class="card-description">Historic Munich beer hall hosting regular brass band performances on weekends. Perfect destination for musicians and traditional culture enthusiasts!</p>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Brass Band Schedule</h3>
                         <div class="modal-details">
-                            <p><strong>Location:</strong> Munich (Gärtnerplatz district)</p>
-                            <p><strong>Type:</strong> Historic beer hall with traditional atmosphere</p>
-                            <p><strong>Brass Bands:</strong> Weekends (check schedule)</p>
-                            <p><strong>Ambiance:</strong> Authentic Bavarian, locals & tourists mix</p>
+                            <p><strong>Saturday:</strong> Live brass bands 7pm-11pm</p>
+                            <p><strong>Sunday:</strong> Live brass bands 11am-3pm, 7pm-11pm</p>
+                            <p><strong>Style:</strong> Traditional Bavarian brass & folk music</p>
+                            <p><strong>Atmosphere:</strong> Lively, communal, authentic</p>
                         </div>
                     </div>
+                    
                     <div class="modal-section">
-                        <h3>Perfect For Musicians</h3>
+                        <h3>Dining</h3>
                         <div class="modal-details">
-                            <p>✓ Regular brass band performances on weekends</p>
-                            <p>✓ Great networking opportunity with local musicians</p>
-                            <p>✓ Authentic Bavarian food & traditional beers</p>
-                            <p>✓ Join jam sessions if you bring your instrument!</p>
+                            <p><strong>Cuisine:</strong> Traditional Bavarian specialties</p>
+                            <p><strong>Highlights:</strong> Schweinshaxe, käsespätzle, schnitzel</p>
+                            <p><strong>Beverages:</strong> Famous Munich beer selection</p>
+                            <p><strong>Price Range:</strong> €15-30 per main course</p>
                         </div>
                     </div>
+                    
                     <div class="modal-section">
-                        <h3>Experience</h3>
-                        <p>Sit back, enjoy traditional Bavarian food, cold Bavarian wheat beer, and live brass music. The perfect Munich experience combining culture, music, and food!</p>
+                        <h3>Getting There & Public Transport</h3>
+                        <div class="modal-details">
+                            <p><strong>Address:</strong> Lilienstrasse 51, Munich</p>
+                            <p><strong>Distance:</strong> 28km from Hallbergmoos</p>
+                            <p><strong>Nearest U-Bahn:</strong> U3 Candidplatz (2 min walk)</p>
+                            <p><strong>Nearest S-Bahn:</strong> S2/S6 Candidplatz (2 min walk)</p>
+                            <p><strong>Hours:</strong> 11am-midnight daily</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Weather for Events (Jan 18-Feb 15)</h3>
+                        <div class="modal-details">
+                            <p><strong>⚠️ Alert:</strong> Snow Jan 19-20, but indoors - unaffected</p>
+                            <p><strong>Best Days:</strong> All weekend (weather-proof beer hall)</p>
+                            <p><strong>Warmth:</strong> Cozy heated interior perfect for winter</p>
+                            <p><strong>Travel:</strong> Allow 45 min from Hallbergmoos even with snow</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>For Musicians</h3>
+                        <div class="modal-details">
+                            <p><strong>Community:</strong> Great place to meet other brass musicians</p>
+                            <p><strong>Informal Jamming:</strong> Musicians often welcome to join informally</p>
+                            <p><strong>Contact:</strong> +49 89 4423666 - Call ahead to play</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Nearby Restaurants & Cafés (Au District)</h3>
+                        <div class="modal-details">
+                            <p><strong>🍺 Wirtshaus in der Au</strong> - THE venue<br>Historic brass band beer hall, perfect for musicians</p>
+                            <p><strong>🍽️ Paulaner Bräuhaus</strong> - 3 min walk<br>Munich brewery restaurant, excellent Bavarian cuisine</p>
+                            <p><strong>🥨 Zur Brez'n</strong> - 5 min walk nearby<br>Traditional Bavarian with outdoor biergarten (seasonal)</p>
+                            <p><strong>🍖 Augustiner-Bräu Eckschänke</strong> - 8 min walk<br>Iconic Munich beer hall, great alternative if full</p>
+                        </div>
                     </div>
                 `
             },
-            // ... keep all your other existing event definitions here unchanged ...
-            // firebird, deutsches, skiing, gaming, wjgc, labrassbanda, brasswiesn, gg-bavaria,
-            // summergaming, culinary, fruehjahr, etc.
+            firebird: {
+                title: "Munich Academic Symphony - Firebird Ballet",
+                date: "Feb 1, 2026 • 8pm",
+                location: "Munich Herkulessaal",
+                distance: "28km",
+                price: "€28-45",
+                details: `
+                    <div class="modal-section">
+                        <h3>Program Overview</h3>
+                        <p class="card-description">Munich Academic Symphony performs Stravinsky's iconic "Firebird" ballet suite alongside opera excerpts and a Munich premiere. Orchestral music at its finest!</p>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Program Details</h3>
+                        <div class="modal-details">
+                            <p><strong>Main Work:</strong> Stravinsky - The Firebird Ballet Suite (complete)</p>
+                            <p><strong>Additional Music:</strong> Schreker opera excerpts, chamber pieces</p>
+                            <p><strong>Premiere:</strong> "Der dunkle Spiegel" (Munich premiere)</p>
+                            <p><strong>Duration:</strong> Approx 90 minutes with intermission</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Event Details</h3>
+                        <div class="modal-details">
+                            <p><strong>Date:</strong> Saturday, February 1, 2026</p>
+                            <p><strong>Performance Time:</strong> 8:00 PM</p>
+                            <p><strong>Pre-Talk:</strong> 11:00 AM (optional background discussion)</p>
+                            <p><strong>Tickets:</strong> €28-45 depending on seating</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>About Herkulessaal</h3>
+                        <div class="modal-details">
+                            <p><strong>Architecture:</strong> Stunning Residenz palace setting</p>
+                            <p><strong>Acoustics:</strong> Excellent concert hall acoustics</p>
+                            <p><strong>Capacity:</strong> 900 seats</p>
+                            <p><strong>Atmosphere:</strong> Intimate, elegant classical setting</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Booking & Access</h3>
+                        <div class="modal-details">
+                            <p><strong>Venue:</strong> Herkulessaal, Residenzstrasse, Munich</p>
+                            <p><strong>Booking:</strong> Reserve online or call ahead</p>
+                            <p><strong>Getting There:</strong> 28km from Hallbergmoos, direct public transport</p>
+                        </div>
+                    </div>
+                `
+            },
+            deutsches: {
+                title: "Deutsches Museum - Science & Technology",
+                date: "Daily 9am-5pm",
+                location: "Munich",
+                distance: "28km",
+                price: "€14 adults",
+                details: `
+                    <div class="modal-section">
+                        <h3>Overview</h3>
+                        <p class="card-description">The world's largest science and technology museum with 28,000 exhibits spanning aviation, energy, transport, computing, and more. Perfect for engineers and curious minds!</p>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Must-See Sections</h3>
+                        <div class="modal-details">
+                            <p><strong>✓ Aviation & Space:</strong> Historic aircraft, flight simulators, space exploration</p>
+                            <p><strong>✓ Energy:</strong> Nuclear power, renewable energy, electricity demonstrations</p>
+                            <p><strong>✓ Mining & Salt:</strong> Underground salt mine reconstruction</p>
+                            <p><strong>✓ Transportation:</strong> Historic vehicles, locomotives, ships</p>
+                            <p><strong>✓ Computing:</strong> Early computers to modern technology</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Special Features</h3>
+                        <div class="modal-details">
+                            <p><strong>Planetarium:</strong> Daily shows (additional fee €9)</p>
+                            <p><strong>OMNIMAX Cinema:</strong> Large-format films</p>
+                            <p><strong>Interactive Exhibits:</strong> Hands-on demonstrations</p>
+                            <p><strong>Demo Theater:</strong> Live science experiments</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Practical Information</h3>
+                        <div class="modal-details">
+                            <p><strong>Hours:</strong> Daily 9am-5pm (closed Mondays)</p>
+                            <p><strong>Admission:</strong> €14 adults, €8.50 children</p>
+                            <p><strong>Duration:</strong> 4-6 hours for full visit</p>
+                            <p><strong>Accessibility:</strong> Wheelchair accessible, elevators throughout</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Getting There</h3>
+                        <div class="modal-details">
+                            <p><strong>Address:</strong> Museumsinsel 1, Munich (on Museum Island)</p>
+                            <p><strong>Distance:</strong> 28km from Hallbergmoos</p>
+                            <p><strong>Parking:</strong> Limited on-site, public transport recommended</p>
+                            <p><strong>Public Transport:</strong> Direct U6 subway line</p>
+                        </div>
+                    </div>
+                `
+            },
+            skiing: {
+                title: "Cross-Country Skiing - Moosrain Loop",
+                date: "Weather dependent",
+                location: "Freising",
+                distance: "4km",
+                price: "FREE",
+                details: `
+                    <div class="modal-section">
+                        <h3>Overview</h3>
+                        <p class="card-description">Beautiful 12km cross-country skiing loop near Freising with gentle terrain. Perfect for winter exercise and enjoying the Bavarian countryside just minutes from home!</p>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Route Details</h3>
+                        <div class="modal-details">
+                            <p><strong>Total Distance:</strong> 12km loop (can shorten to 7km or 9km)</p>
+                            <p><strong>Difficulty:</strong> Easy to moderate</p>
+                            <p><strong>Terrain:</strong> Gentle rolling hills, mixed terrain</p>
+                            <p><strong>Trail Type:</strong> Classic Nordic skiing + skate skiing options</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Conditions & Timing</h3>
+                        <div class="modal-details">
+                            <p><strong>Current Status:</strong> Weather dependent (check conditions)</p>
+                            <p><strong>Best Days This Week:</strong> Tue-Fri</p>
+                            <p><strong>Ideal Snow Depth:</strong> 10-15cm</p>
+                            <p><strong>Duration:</strong> 1.5-2 hours typical</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>What to Bring</h3>
+                        <div class="modal-details">
+                            <p><strong>Required:</strong> Cross-country skis, poles, boots, bindings</p>
+                            <p><strong>Wear:</strong> Warm layers, hat, gloves, waterproof jacket</p>
+                            <p><strong>Optional:</strong> Backpack, water, energy snacks</p>
+                            <p><strong>Tip:</strong> Bring spare gloves - hands get wet!</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Getting There</h3>
+                        <div class="modal-details">
+                            <p><strong>Location:</strong> Moosrain area, Freising</p>
+                            <p><strong>Distance:</strong> Just 4km from Hallbergmoos!</p>
+                            <p><strong>Parking:</strong> Free parking at trailhead</p>
+                            <p><strong>Access:</strong> Self-guided, no reservation needed</p>
+                        </div>
+                    </div>
+                `
+            },
+            gaming: {
+                title: "Gaming Monday @ Gasteig",
+                date: "Every Monday 3pm",
+                location: "Munich Gasteig HP8",
+                distance: "28km",
+                price: "FREE",
+                details: `
+                    <div class="modal-section">
+                        <h3>Overview</h3>
+                        <p class="card-description">Regular PC gaming meetup at Gasteig cultural center. Bring your own device or use theirs. All games, all players welcome!</p>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Event Details</h3>
+                        <div class="modal-details">
+                            <p><strong>When:</strong> Every Monday, 3:00 PM</p>
+                            <p><strong>Where:</strong> Gasteig HP8 (Gasteig cultural center)</p>
+                            <p><strong>Cost:</strong> FREE (Gasteig admission covers event)</p>
+                            <p><strong>Age:</strong> 6+ years old welcome</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Gaming Setup</h3>
+                        <div class="modal-details">
+                            <p><strong>Bring Your Own Computer (BYOC):</strong> Laptops, desktops welcome</p>
+                            <p><strong>Use Theirs:</strong> Gaming PCs available to use</p>
+                            <p><strong>Consoles:</strong> Nintendo Switch, PS5, Xbox available</p>
+                            <p><strong>Genres:</strong> All types - FPS, RPG, strategy, indie, retro</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Community</h3>
+                        <div class="modal-details">
+                            <p><strong>Friendly Atmosphere:</strong> Casual, welcoming community</p>
+                            <p><strong>No Registration:</strong> Just drop in!</p>
+                            <p><strong>Various Skill Levels:</strong> Beginners to competitive players</p>
+                            <p><strong>Networking:</strong> Great place to meet other gamers</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Getting There & Info</h3>
+                        <div class="modal-details">
+                            <p><strong>Venue:</strong> Gasteig HP8, Rosenheimer Str. 5, Munich</p>
+                            <p><strong>Distance:</strong> 28km from Hallbergmoos</p>
+                            <p><strong>Public Transport:</strong> U6 subway line</p>
+                            <p><strong>Website:</strong> gasteig.de for updates and additional info</p>
+                        </div>
+                    </div>
+                `
+            },
+            outofbox: {
+                title: "Out of the Box: The Resonance of Time",
+                date: "Jan 10 - Feb 2, 2026",
+                location: "Multiple Munich venues",
+                distance: "Variable",
+                price: "€12-15 per event",
+                details: `
+                    <div class="modal-section">
+                        <h3>Overview</h3>
+                        <p class="card-description">Festival exploring cultural heritage, identity, and memory through concerts, performances, and artistic expressions across Munich venues. Interdisciplinary arts celebration.</p>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Event Format</h3>
+                        <div class="modal-details">
+                            <p><strong>Duration:</strong> Multi-week festival (Jan 10 - Feb 2)</p>
+                            <p><strong>Venues:</strong> Various theaters, concert halls, galleries</p>
+                            <p><strong>Types:</strong> Concerts, theater, performance art, exhibitions</p>
+                            <p><strong>Themes:</strong> Memory, identity, cultural expression</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Festival Highlights</h3>
+                        <div class="modal-details">
+                            <p><strong>✓ Concerts:</strong> Classical, contemporary, world music</p>
+                            <p><strong>✓ Theater:</strong> Contemporary productions</p>
+                            <p><strong>✓ Performance Art:</strong> Experimental works</p>
+                            <p><strong>✓ Visual Art:</strong> Installations and exhibitions</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Practical Information</h3>
+                        <div class="modal-details">
+                            <p><strong>Ticket Prices:</strong> €12-15 per individual event</p>
+                            <p><strong>Festival Pass:</strong> Available for multiple events</p>
+                            <p><strong>Schedule:</strong> Various times - check program</p>
+                            <p><strong>Languages:</strong> German and English performances</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Location Info</h3>
+                        <div class="modal-details">
+                            <p><strong>Primary Venue:</strong> Freising area also participating</p>
+                            <p><strong>Distance:</strong> Various venues, 4-28km from Hallbergmoos</p>
+                            <p><strong>Website:</strong> Check festival site for complete program</p>
+                        </div>
+                    </div>
+                `
+            },
+            schaffler: {
+                title: "Schäffler Dance Festival",
+                date: "Until Feb 15, 2026",
+                location: "Munich public squares",
+                distance: "28km",
+                price: "FREE",
+                details: `
+                    <div class="modal-section">
+                        <h3>Overview</h3>
+                        <p class="card-description">Famous Schäffler Dance tradition dating back 600+ years. Watch performers in red jackets dancing across Munich's historic public squares as part of a historic 7-year cycle celebration.</p>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>About the Tradition</h3>
+                        <div class="modal-details">
+                            <p><strong>History:</strong> Started 1517 after plague, danced every 7 years</p>
+                            <p><strong>Dancers:</strong> Young men in traditional red jackets & knickers</p>
+                            <p><strong>Dance Style:</strong> Energetic, acrobatic hopping patterns</p>
+                            <p><strong>Significance:</strong> UNESCO protected cultural heritage</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Dance Schedule</h3>
+                        <div class="modal-details">
+                            <p><strong>Performance Dates:</strong> Throughout Jan-Feb 2026</p>
+                            <p><strong>Main Squares:</strong> Marienplatz, Viktualienmarkt, others</p>
+                            <p><strong>Times:</strong> Various - typically afternoons</p>
+                            <p><strong>Duration:</strong> 15-20 minutes per performance</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>How to Experience</h3>
+                        <div class="modal-details">
+                            <p><strong>Cost:</strong> FREE - public performances</p>
+                            <p><strong>Best Viewing:</strong> Marienplatz (city center)</p>
+                            <p><strong>Crowds:</strong> Popular event - arrive early</p>
+                            <p><strong>Photography:</strong> Bring cameras for great shots</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Getting There</h3>
+                        <div class="modal-details">
+                            <p><strong>Location:</strong> Munich historic squares</p>
+                            <p><strong>Distance:</strong> 28km from Hallbergmoos</p>
+                            <p><strong>Public Transport:</strong> Easy subway access to Marienplatz</p>
+                            <p><strong>Schedule:</strong> Check munich.travel for exact performance times</p>
+                        </div>
+                    </div>
+                `
+            },
+            dachau: {
+                title: "Dachau Palace & Old Town Walking Tour",
+                date: "Any weekend",
+                location: "Dachau",
+                distance: "25km",
+                price: "FREE",
+                details: `
+                    <div class="modal-section">
+                        <h3>Overview</h3>
+                        <p class="card-description">Explore Dachau's stunning Renaissance palace and charming old town. Picturesque Altstadt streets and historic squares perfect for winter walking adventures just 25km away!</p>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Dachau Palace</h3>
+                        <div class="modal-details">
+                            <p><strong>Architecture:</strong> Renaissance palace with courtyard</p>
+                            <p><strong>History:</strong> Former Bavarian royal residence (16th century)</p>
+                            <p><strong>Interiors:</strong> Historic rooms, chapel, galleries</p>
+                            <p><strong>Entry:</strong> Free courtyard access, museum tours available</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Old Town (Altstadt) Highlights</h3>
+                        <div class="modal-details">
+                            <p><strong>Market Square:</strong> Historic center with traditional buildings</p>
+                            <p><strong>St. Jakob Church:</strong> Gothic architecture landmark</p>
+                            <p><strong>Cobblestone Streets:</strong> Charming medieval layout</p>
+                            <p><strong>Historic Houses:</strong> Well-preserved 16th-18th century structures</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Walking Tour Information</h3>
+                        <div class="modal-details">
+                            <p><strong>Duration:</strong> 2-3 hours self-guided walk</p>
+                            <p><strong>Difficulty:</strong> Easy to moderate</p>
+                            <p><strong>Guided Tours:</strong> Available from local tourism office</p>
+                            <p><strong>Cost:</strong> FREE (self-guided)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Amenities & Getting There</h3>
+                        <div class="modal-details">
+                            <p><strong>Cafés & Restaurants:</strong> Several in town center</p>
+                            <p><strong>Parking:</strong> Free parking near town</p>
+                            <p><strong>Distance:</strong> 25km from Hallbergmoos (~30 min drive)</p>
+                            <p><strong>Public Transport:</strong> S-Bahn connections available</p>
+                        </div>
+                    </div>
+                `
+            },
+            bmw: {
+                title: "BMW Museum - Automotive Heritage",
+                date: "Daily 10am-6pm",
+                location: "Munich",
+                distance: "28km",
+                price: "€12 adults",
+                details: `
+                    <div class="modal-section">
+                        <h3>Overview</h3>
+                        <p class="card-description">Seven levels of BMW history, technology, and design excellence. Perfect for engineering enthusiasts, automotive fans, and anyone interested in design innovation!</p>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Museum Levels</h3>
+                        <div class="modal-details">
+                            <p><strong>Level 1:</strong> Origins & early motorcycles</p>
+                            <p><strong>Level 2:</strong> Classic cars (1920s-1950s)</p>
+                            <p><strong>Level 3:</strong> Modern sports cars</p>
+                            <p><strong>Level 4:</strong> Technology & innovation</p>
+                            <p><strong>Level 5:</strong> Design & future concepts</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Highlights</h3>
+                        <div class="modal-details">
+                            <p><strong>✓ Historic Vehicles:</strong> Rare and iconic BMW models</p>
+                            <p><strong>✓ Interactive Displays:</strong> Engine cutaways, engineering demos</p>
+                            <p><strong>✓ Design Studio:</strong> Future concepts and prototypes</p>
+                            <p><strong>✓ Motorcycle Collection:</strong> From early to modern racing bikes</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Practical Information</h3>
+                        <div class="modal-details">
+                            <p><strong>Hours:</strong> Daily 10am-6pm (closed Mondays)</p>
+                            <p><strong>Admission:</strong> €12 adults, €6 children</p>
+                            <p><strong>Duration:</strong> 2-3 hours typical</p>
+                            <p><strong>Accessibility:</strong> Wheelchair accessible, elevators throughout</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Getting There</h3>
+                        <div class="modal-details">
+                            <p><strong>Location:</strong> BMW Museum, Petuelring 130, Munich</p>
+                            <p><strong>Distance:</strong> 28km from Hallbergmoos</p>
+                            <p><strong>Parking:</strong> On-site paid parking available</p>
+                            <p><strong>Public Transport:</strong> U6 subway nearby</p>
+                        </div>
+                    </div>
+                `
+            },
+            sledding: {
+                title: "Sledding - Flaucher Hill",
+                date: "Weather dependent",
+                location: "Munich",
+                distance: "30km",
+                price: "FREE",
+                details: `
+                    <div class="modal-section">
+                        <h3>Overview</h3>
+                        <p class="card-description">Popular family sledding slope near Munich with excellent snow conditions expected through January. Beautiful views and fun for all ages!</p>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Slope Details</h3>
+                        <div class="modal-details">
+                            <p><strong>Location:</strong> Flaucher area, Isar valley</p>
+                            <p><strong>Difficulty:</strong> Beginner-friendly with moderate sections</p>
+                            <p><strong>Vertical Drop:</strong> ~30-40 meters</p>
+                            <p><strong>Duration:</strong> 5-10 minute runs</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Conditions & Season</h3>
+                        <div class="modal-details">
+                            <p><strong>Current Status:</strong> Weather dependent</p>
+                            <p><strong>Expected Snow:</strong> Excellent conditions through January</p>
+                            <p><strong>Best Days This Week:</strong> Mon-Fri after fresh snow</p>
+                            <p><strong>Peak Times:</strong> Weekends can be crowded</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>What to Bring</h3>
+                        <div class="modal-details">
+                            <p><strong>Essential:</strong> Sled/sledge (rentals sometimes available)</p>
+                            <p><strong>Clothing:</strong> Warm layers, waterproof jacket, gloves</p>
+                            <p><strong>Safety:</strong> Helmets recommended for children</p>
+                            <p><strong>Optional:</strong> Thermos, snacks, camera</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Getting There & Scenery</h3>
+                        <div class="modal-details">
+                            <p><strong>Location:</strong> Flaucher, Isar valley, Munich</p>
+                            <p><strong>Distance:</strong> 30km from Hallbergmoos (~40 min)</p>
+                            <p><strong>Views:</strong> Beautiful Isar valley panoramas</p>
+                            <p><strong>Parking:</strong> Free parking at trailhead</p>
+                        </div>
+                    </div>
+                `
+            },
+            gasteig: {
+                title: "Gasteig Philharmonic - Weekend Matinee",
+                date: "Jan 25, 2pm",
+                location: "Gasteig, Munich",
+                distance: "28km",
+                price: "€25-60",
+                details: `
+                    <div class="modal-section">
+                        <h3>Overview</h3>
+                        <p class="card-description">Munich Philharmonic Orchestra weekend concert featuring classical repertoire with world-class musicians in the stunning Gasteig concert hall.</p>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Concert Details</h3>
+                        <div class="modal-details">
+                            <p><strong>Date:</strong> Saturday, January 25, 2026</p>
+                            <p><strong>Time:</strong> 2:00 PM (90-minute concert)</p>
+                            <p><strong>Orchestra:</strong> Munich Philharmonic</p>
+                            <p><strong>Program:</strong> Classical masterpieces (program varies)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Venue - Gasteig HP8</h3>
+                        <div class="modal-details">
+                            <p><strong>Architecture:</strong> Modern cultural center, opened 2021</p>
+                            <p><strong>Acoustics:</strong> State-of-the-art concert hall</p>
+                            <p><strong>Seating:</strong> 2,400 seats in main concert hall</p>
+                            <p><strong>Amenities:</strong> Restaurants, cafés, galleries</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Ticket Information</h3>
+                        <div class="modal-details">
+                            <p><strong>Price Range:</strong> €25-60 depending on seating</p>
+                            <p><strong>Booking:</strong> Online or box office</p>
+                            <p><strong>Dress Code:</strong> Smart casual acceptable</p>
+                            <p><strong>Advance Purchase:</strong> Recommended</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Getting There</h3>
+                        <div class="modal-details">
+                            <p><strong>Address:</strong> Rosenheimer Str. 5, Munich</p>
+                            <p><strong>Distance:</strong> 28km from Hallbergmoos</p>
+                            <p><strong>Public Transport:</strong> U6 subway line direct</p>
+                            <p><strong>Parking:</strong> On-site parking available (€6-8)</p>
+                        </div>
+                    </div>
+                `
+            },
+            residenz: {
+                title: "Residenztheater - Bavarian State Theatre",
+                date: "Various daily shows",
+                location: "Munich",
+                distance: "28km",
+                price: "€15-85",
+                details: `
+                    <div class="modal-section">
+                        <h3>Overview</h3>
+                        <p class="card-description">Historic Bavarian State Theatre offering classical and contemporary productions in German. Home to Munich's elite theatrical performances in a stunning neo-classical building.</p>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Theater History</h3>
+                        <div class="modal-details">
+                            <p><strong>Founded:</strong> 1753 (one of Germany's oldest theaters)</p>
+                            <p><strong>Architecture:</strong> Baroque/neo-classical splendor</p>
+                            <p><strong>Capacity:</strong> 500 seats (intimate setting)</p>
+                            <p><strong>Significance:</strong> Premier stage for classical repertoire</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Performance Types</h3>
+                        <div class="modal-details">
+                            <p><strong>Classical Drama:</strong> Shakespeare, Goethe, Schiller</p>
+                            <p><strong>Contemporary:</strong> Modern interpretations & new works</p>
+                            <p><strong>Language:</strong> German-language performances</p>
+                            <p><strong>Quality:</strong> World-class acting and production</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Practical Information</h3>
+                        <div class="modal-details">
+                            <p><strong>Performance Times:</strong> Various (typically evening & matinees)</p>
+                            <p><strong>Ticket Prices:</strong> €15-85 depending on seat</p>
+                            <p><strong>Language:</strong> German performance (English aids available)</p>
+                            <p><strong>Booking:</strong> Online or at box office</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Location & Access</h3>
+                        <div class="modal-details">
+                            <p><strong>Address:</strong> Residenzstrasse 1, Munich city center</p>
+                            <p><strong>Distance:</strong> 28km from Hallbergmoos</p>
+                            <p><strong>Public Transport:</strong> Marienplatz U-Bahn station nearby</p>
+                            <p><strong>Atmosphere:</strong> Elegant, dress-up experience recommended</p>
+                        </div>
+                    </div>
+                `
+            },
+            volksbad: {
+                title: "Müller'sches Volksbad - Historic Bath House",
+                date: "Daily 7:30am-11pm",
+                location: "Munich",
+                distance: "28km",
+                price: "€6.50 entry",
+                details: `
+                    <div class="modal-section">
+                        <h3>Overview</h3>
+                        <p class="card-description">Beautiful Art Nouveau thermal baths with swimming pools, saunas, and steam rooms. An authentic Munich experience since 1901!</p>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Facilities</h3>
+                        <div class="modal-details">
+                            <p><strong>✓ Swimming Pools:</strong> Large main pool + smaller pools</p>
+                            <p><strong>✓ Saunas:</strong> Traditional sauna, steam room</p>
+                            <p><strong>✓ Thermal Baths:</strong> Warm mineral water pools</p>
+                            <p><strong>✓ Rest Areas:</strong> Lounge zones, changing rooms</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Architecture & Atmosphere</h3>
+                        <div class="modal-details">
+                            <p><strong>Style:</strong> Art Nouveau (Jugendstil)</strong></p>
+                            <p><strong>Opened:</strong> 1901 (historic Munich institution)</p>
+                            <p><strong>Aesthetic:</strong> Ornate tiles, elegant design</p>
+                            <p><strong>Atmosphere:</strong> Relaxing, authentic Bavarian experience</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Practical Information</h3>
+                        <div class="modal-details">
+                            <p><strong>Hours:</strong> Daily 7:30am-11pm (closed Tuesdays)</p>
+                            <p><strong>Entry Fee:</strong> €6.50 (daily pass)</p>
+                            <p><strong>Locker Rental:</strong> €1-2 deposit</p>
+                            <p><strong>Swimwear:</strong> Required; rentals sometimes available</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Getting There</h3>
+                        <div class="modal-details">
+                            <p><strong>Address:</strong> Müller'sches Volksbad, Munich</p>
+                            <p><strong>Distance:</strong> 28km from Hallbergmoos</p>
+                            <p><strong>Public Transport:</strong> U6 nearby</p>
+                            <p><strong>Tip:</strong> Great after-work relaxation spot</p>
+                        </div>
+                    </div>
+                `
+            },
+            jazzbar: {
+                title: "Jazzbar Vogler - Sunday Jam Session",
+                date: "Sunday evenings",
+                location: "Munich",
+                distance: "28km",
+                price: "Drinks & music charges",
+                details: `
+                    <div class="modal-section">
+                        <h3>Overview</h3>
+                        <p class="card-description">Cozy jazz bar with regular Sunday jam sessions. Musicians welcome to participate! Great atmosphere for jazz lovers and players to connect.</p>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Jam Session Details</h3>
+                        <div class="modal-details">
+                            <p><strong>When:</strong> Every Sunday evening</p>
+                            <p><strong>Time:</strong> Typically 8pm-midnight</p>
+                            <p><strong>Musicians:</strong> All levels welcome</p>
+                            <p><strong>Format:</strong> Open jam - first-come basis</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>For Musicians</h3>
+                        <div class="modal-details">
+                            <p><strong>Instruments:</strong> Bring your own or ask to borrow</p>
+                            <p><strong>House Band:</strong> Establishes groove, accompanies</p>
+                            <p><strong>Song Selection:</strong> Standard jazz repertoire</p>
+                            <p><strong>Etiquette:</strong> Friendly, supportive community</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Atmosphere & Drinks</h3>
+                        <div class="modal-details">
+                            <p><strong>Vibe:</strong> Intimate, casual jazz bar setting</p>
+                            <p><strong>Craft Beer:</strong> Quality selection</p>
+                            <p><strong>Cocktails:</strong> Classic jazz bar specialties</p>
+                            <p><strong>Food:</strong> Light snacks available</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Getting There</h3>
+                        <div class="modal-details">
+                            <p><strong>Location:</strong> Munich (city center area)</p>
+                            <p><strong>Distance:</strong> 28km from Hallbergmoos</p>
+                            <p><strong>Call Ahead:</strong> Confirm jam session schedule</p>
+                            <p><strong>Tip:</strong> Perfect for musicians looking to connect</p>
+                        </div>
+                    </div>
+                `
+            },
+            // NEXT 7 DAYS (additional cards)
+            freisinger: {
+                title: "Freisinger Winterlights - Music & Lights",
+                date: "Jan 30 - Feb 1, 2026",
+                location: "Freising",
+                distance: "4km",
+                price: "€8-12",
+                details: `
+                    <div class="modal-section">
+                        <h3>Overview</h3>
+                        <p class="card-description">Winter light installations with live music performances throughout historic Freising. Beautiful illuminations and intimate performances in your hometown!</p>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Event Highlights</h3>
+                        <div class="modal-details">
+                            <p><strong>✓ Light Installations:</strong> Beautiful illuminated pathways and landmarks</p>
+                            <p><strong>✓ Live Music:</strong> Classical, jazz, and folk performances</p>
+                            <p><strong>✓ Festive Atmosphere:</strong> Mulled wine and local foods</p>
+                            <p><strong>✓ Historic Town:</strong> Walk through medieval streets lit up</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Practical Information</h3>
+                        <div class="modal-details">
+                            <p><strong>Dates:</strong> Jan 30 - Feb 1, 2026 (3 days)</p>
+                            <p><strong>Hours:</strong> Usually 5pm-11pm daily</p>
+                            <p><strong>Admission:</strong> €8-12 per person</p>
+                            <p><strong>Best For:</strong> Families, couples, music lovers</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Getting There</h3>
+                        <div class="modal-details">
+                            <p><strong>Location:</strong> Historic Freising center</p>
+                            <p><strong>Distance:</strong> Just 4km from Hallbergmoos!</p>
+                            <p><strong>Parking:</strong> Free parking near town center</p>
+                            <p><strong>Easy Access:</strong> 10-minute drive or public transport</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Weather & Conditions</h3>
+                        <div class="modal-details">
+                            <p><strong>⚠️ Alert:</strong> Snow Jan 19-20, clear by event dates</p>
+                            <p><strong>Temperature:</strong> -2°C to 0°C (cold - dress warmly!)</p>
+                            <p><strong>Best Days:</strong> All three days (evening lights shine regardless)</p>
+                            <p><strong>Tip:</strong> Bring hot thermos, winter coat</p>
+                        </div>
+                    </div>
+                `
+            },
+            carnival: {
+                title: "Munich Carnival Season",
+                date: "Late Jan - Early March 2026",
+                location: "Munich",
+                distance: "28km",
+                price: "FREE-€50 (ball tickets)",
+                details: `
+                    <div class="modal-section">
+                        <h3>Overview</h3>
+                        <p class="card-description">Traditional carnival balls, parades, and celebrations throughout Munich. Narrhalla Ball, Schäffler dancers, brass bands, and festive street parties! Perfect for Bavarian cultural immersion.</p>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Main Events</h3>
+                        <div class="modal-details">
+                            <p><strong>✓ Narrhalla Ball:</strong> Jan 31 - Grand costume ball</p>
+                            <p><strong>✓ Street Parties:</strong> Marienplatz and surrounding squares</p>
+                            <p><strong>✓ Schäffler Dancers:</strong> Traditional red jacket performances</p>
+                            <p><strong>✓ Brass Band Parades:</strong> Street music and processions</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Carnival Traditions</h3>
+                        <div class="modal-details">
+                            <p><strong>Costumes:</strong> Elaborate traditional Bavarian dress</p>
+                            <p><strong>Music:</strong> Brass bands, folk music, traditional songs</p>
+                            <p><strong>Food & Drink:</strong> Carnival pastries, beer, mulled wine</p>
+                            <p><strong>Community:</strong> Locals and visitors celebrating together</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Key Dates (This Year)</h3>
+                        <div class="modal-details">
+                            <p><strong>Jan 31:</strong> Narrhalla Ball (evening formal event)</p>
+                            <p><strong>Feb 1:</strong> Carnival Sunday street celebrations</p>
+                            <p><strong>Feb 4-8:</strong> Ongoing parades and performances</p>
+                            <p><strong>Through Early March:</strong> Various carnival balls</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Getting There</h3>
+                        <div class="modal-details">
+                            <p><strong>Location:</strong> Munich city center, Marienplatz</p>
+                            <p><strong>Distance:</strong> 28km from Hallbergmoos</p>
+                            <p><strong>Public Transport:</strong> Easy subway access</p>
+                            <p><strong>Street Parties:</strong> FREE • Balls €20-50 ticket</p>
+                        </div>
+                    </div>
+                `
+            },
+            villa: {
+                title: "Villa Stuck - Symbolism & Modern Art",
+                date: "Until 30 March 2026",
+                location: "Munich",
+                distance: "28km",
+                price: "€10 adults",
+                details: `
+                    <div class="modal-section">
+                        <h3>Overview</h3>
+                        <p class="card-description">Historic artist's villa with contemporary art exhibitions. Stunning Art Nouveau architecture combined with modern artistic expressions and installations.</p>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Villa & Collections</h3>
+                        <div class="modal-details">
+                            <p><strong>✓ Art Nouveau Architecture:</strong> Historic 1897 mansion</p>
+                            <p><strong>✓ Artist's Studio:</strong> Original workspace preserved</p>
+                            <p><strong>✓ Contemporary Exhibitions:</strong> Modern art installations</p>
+                            <p><strong>✓ Symbolic Design:</strong> Symbolic art movement focus</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Current Exhibition</h3>
+                        <div class="modal-details">
+                            <p><strong>Theme:</strong> Symbolism meets modern interpretation</p>
+                            <p><strong>Duration:</strong> Until March 30, 2026</p>
+                            <p><strong>Works:</strong> Mix of historic and contemporary pieces</p>
+                            <p><strong>Focus:</strong> Artistic symbolism across centuries</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Practical Information</h3>
+                        <div class="modal-details">
+                            <p><strong>Hours:</strong> Tue-Sun 10am-6pm (closed Mondays)</p>
+                            <p><strong>Admission:</strong> €10 adults, €5 students/seniors</p>
+                            <p><strong>Duration:</strong> 1.5-2 hours recommended</p>
+                            <p><strong>Guided Tours:</strong> Available (additional fee)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Getting There</h3>
+                        <div class="modal-details">
+                            <p><strong>Address:</strong> Villa Stuck, Munich</p>
+                            <p><strong>Distance:</strong> 28km from Hallbergmoos</p>
+                            <p><strong>Public Transport:</strong> U-Bahn accessible</p>
+                            <p><strong>Parking:</strong> Limited street parking nearby</p>
+                        </div>
+                    </div>
+                `
+            },
+            // FUTURE EVENTS (4+ weeks)
+            springfest: {
+                title: "Munich Spring Festival (Frühlingsfest)",
+                date: "April 17 - May 10, 2026",
+                location: "Munich Theresienwiese",
+                distance: "28km",
+                price: "FREE entry • €15-25 food/drinks",
+                details: `
+                    <div class="modal-section">
+                        <h3>Overview</h3>
+                        <p class="card-description">Famous spring celebration with beer tents, brass bands daily, rides, and Bavarian festivities. Perfect for brass musicians and Oktoberfest lovers!</p>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Main Attractions</h3>
+                        <div class="modal-details">
+                            <p><strong>✓ Beer Tents:</strong> Bayernland, Hippodrom, others</p>
+                            <p><strong>✓ Brass Bands:</strong> Live performances daily</p>
+                            <p><strong>✓ Rides & Attractions:</strong> Ferris wheel, carnival games</p>
+                            <p><strong>✓ Bavarian Cuisine:</strong> Traditional food stalls</p>
+                            <p><strong>✓ Festive Atmosphere:</strong> Community celebration</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Event Details</h3>
+                        <div class="modal-details">
+                            <p><strong>Duration:</strong> 24 days (April 17 - May 10)</p>
+                            <p><strong>Hours:</strong> 10am-11pm daily</p>
+                            <p><strong>Admission:</strong> FREE</p>
+                            <p><strong>Crowds:</strong> Busiest weekends (arrive early)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>For Brass Musicians</h3>
+                        <div class="modal-details">
+                            <p><strong>🎺 Daily Brass Bands:</strong> Multiple tents with live music</p>
+                            <p><strong>🎺 Community:</strong> Great place to meet other musicians</p>
+                            <p><strong>🎺 Atmosphere:</strong> Authentic Bavarian celebration</p>
+                            <p><strong>🎺 Traditional Repertoire:</strong> Classic brass band pieces</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Getting There</h3>
+                        <div class="modal-details">
+                            <p><strong>Location:</strong> Theresienwiese, Munich</p>
+                            <p><strong>Distance:</strong> 28km from Hallbergmoos</p>
+                            <p><strong>Parking:</strong> Limited, public transport recommended</p>
+                            <p><strong>Weather:</strong> Spring weather (15-20°C expected)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Planning Tips</h3>
+                        <div class="modal-details">
+                            <p><strong>Best Days:</strong> Weekday afternoons less crowded</p>
+                            <p><strong>Timing:</strong> Arrive early evening for best beer tent seating</p>
+                            <p><strong>Budget:</strong> €50-100 per person for beer, food, attractions</p>
+                            <p><strong>Dress:</strong> Traditional Bavarian dress optional but fun!</p>
+                        </div>
+                    </div>
+                `
+            },
+            gbavaria: {
+                title: "GG Bavaria 2026 - Gaming & E-Sports",
+                date: "March 6-8, 2026",
+                location: "Kleine Olympiahalle, Munich",
+                distance: "30km",
+                price: "€19 (1-day) / €39 (3-day)",
+                details: `
+                    <div class="modal-section">
+                        <h3>Overview</h3>
+                        <p class="card-description">Munich's gaming highlight: e-sports tournaments, indie games, cosplay, workshops, and artist alley. Last year sold out - early bird tickets recommended!</p>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Event Highlights</h3>
+                        <div class="modal-details">
+                            <p><strong>✓ E-Sports Tournaments:</strong> Competitive gaming stages</p>
+                            <p><strong>✓ Indie Game Showcase:</strong> New indie titles and developers</p>
+                            <p><strong>✓ Cosplay Contest:</strong> Costume competition with prizes</p>
+                            <p><strong>✓ Artist Alley:</strong> Digital and traditional artists</p>
+                            <p><strong>✓ Workshops:</strong> Game design, streaming, digital art</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Ticketing & Schedule</h3>
+                        <div class="modal-details">
+                            <p><strong>Dates:</strong> Fri-Sun, March 6-8, 2026</p>
+                            <p><strong>Hours:</strong> 10am-6pm daily</p>
+                            <p><strong>1-Day Pass:</strong> €19 (Friday-Sunday)</p>
+                            <p><strong>3-Day Pass:</strong> €39 (all three days)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>⚠️ Important</h3>
+                        <div class="modal-details">
+                            <p><strong>⚠️ SOLD OUT WARNING:</strong> Last year sold out, especially weekends</p>
+                            <p><strong>Action:</strong> Book early online for guaranteed entry</p>
+                            <p><strong>Busiest Days:</strong> Saturday (March 7)</p>
+                            <p><strong>Tip:</strong> Friday less crowded, easier to explore</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Getting There</h3>
+                        <div class="modal-details">
+                            <p><strong>Venue:</strong> Kleine Olympiahalle, Munich</p>
+                            <p><strong>Distance:</strong> 30km from Hallbergmoos (~45 min)</p>
+                            <p><strong>Parking:</strong> Olympiapark has ample parking</p>
+                            <p><strong>Public Transport:</strong> U6 nearby with direct access</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Booking</h3>
+                        <div class="modal-details">
+                            <p><a href="https://ggbavaria.de/tickets" target="_blank" rel="noopener noreferrer"><strong>🎫 Book GG Bavaria Tickets Online</strong></a></p>
+                            <p><strong>Early Bird:</strong> €17 (if available)</p>
+                            <p><strong>On-Site:</strong> €25 (if still available - expect queues)</p>
+                        </div>
+                    </div>
+                `
+            },
+            labrassbanda: {
+                title: "LaBrassBanda - Polka Party Tour 2026",
+                date: "June 6, 2026",
+                location: "Bierzelt Hallbergmoos",
+                distance: "0km",
+                price: "€35-45",
+                details: `
+                    <div class="modal-section">
+                        <h3>Overview</h3>
+                        <p class="card-description">The iconic Bavarian brass rebels with explosive new "Polka Party" album! Unique blend of brass, pop, techno, and ska coming to your hometown on June 6!</p>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>About LaBrassBanda</h3>
+                        <div class="modal-details">
+                            <p><strong>Style:</strong> Bavarian brass meets electronic music</p>
+                            <p><strong>Energy:</strong> High-energy, danceable performances</p>
+                            <p><strong>Influence:</strong> Traditional + modern fusion</p>
+                            <p><strong>Fanbase:</strong> International following, multi-generational</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>2026 Album & Tour</h3>
+                        <div class="modal-details">
+                            <p><strong>Album:</strong> "Polka Party" - New release 2026</p>
+                            <p><strong>Music Style:</strong> Polka + electronic beats + brass innovation</p>
+                            <p><strong>Live Show:</strong> High-energy performance showcase</p>
+                            <p><strong>What to Expect:</strong> Dancing, brass mastery, cross-genre fusion</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Event Details</h3>
+                        <div class="modal-details">
+                            <p><strong>Date:</strong> Saturday, June 6, 2026</p>
+                            <p><strong>Venue:</strong> Bierzelt Hallbergmoos (beer tent)</p>
+                            <p><strong>Time:</strong> Evening performance (typically 8pm start)</p>
+                            <p><strong>Tickets:</strong> €35-45 advance, €45-50 at door</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>🏡 YOUR HOMETOWN EVENT!</h3>
+                        <div class="modal-details">
+                            <p><strong>🏡 Distance:</strong> 0km - Right in Hallbergmoos!</p>
+                            <p><strong>🏡 Convenience:</strong> No need to travel to Munich</p>
+                            <p><strong>🏡 Community:</strong> Local event, neighborhood celebration</p>
+                            <p><strong>🏡 Perfect For Brass Musicians:</strong> Inspiring live brass performance</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Booking & Info</h3>
+                        <div class="modal-details">
+                            <p><strong>Tickets:</strong> Available online or at venue</p>
+                            <p><strong>Venue:</strong> Bierzelt Hallbergmoos (beer garden tent)</p>
+                            <p><strong>Food & Drink:</strong> Bavarian food, beer selection available</p>
+                            <p><strong>Atmosphere:</strong> Festival vibes, community gathering</p>
+                        </div>
+                    </div>
+                `
+            },
+            brasswiesn: {
+                title: "Brass Wiesn Festival - Eching",
+                date: "July 30 - August 2, 2026",
+                location: "Eching",
+                distance: "15km",
+                price: "€15-25 daily / €50-60 4-day",
+                details: `
+                    <div class="modal-section">
+                        <h3>Overview</h3>
+                        <p class="card-description">Bavarian brass meets modern beats! 4-day festival with 60+ bands, from traditional to rock/jazz. Lake swimming, beer gardens, and authentic Alpine vibes.</p>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Festival Highlights</h3>
+                        <div class="modal-details">
+                            <p><strong>✓ 60+ Brass Bands:</strong> Diverse lineup from classic to experimental</p>
+                            <p><strong>✓ Beer Gardens:</strong> Multiple tents with different atmospheres</p>
+                            <p><strong>✓ Lake Activities:</strong> Swimming in Echinger See</p>
+                            <p><strong>✓ Alpine Huts:</strong> Traditional Bavarian dining experiences</p>
+                            <p><strong>✓ Camping Available:</strong> On-site camping facilities</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>For Brass Musicians</h3>
+                        <div class="modal-details">
+                            <p><strong>🎺 Ultimate Brass Event:</strong> 60+ bands performing</p>
+                            <p><strong>🎺 Networking:</strong> Meet musicians from across Bavaria</p>
+                            <p><strong>🎺 Variety:</strong> Traditional to rock brass fusion</p>
+                            <p><strong>🎺 Community:</strong> Largest brass celebration in region</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Event Details</h3>
+                        <div class="modal-details">
+                            <p><strong>Duration:</strong> 4 days (July 30 - August 2)</p>
+                            <p><strong>Hours:</strong> 11am-midnight daily</p>
+                            <p><strong>Daily Pass:</strong> €15-25</p>
+                            <p><strong>4-Day Pass:</strong> €50-60 (best value)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Getting There & Camping</h3>
+                        <div class="modal-details">
+                            <p><strong>Location:</strong> Echinger See lakeside, Eching</p>
+                            <p><strong>Distance:</strong> 15km from Hallbergmoos</p>
+                            <p><strong>Parking:</strong> Festival parking (€5-10)</p>
+                            <p><strong>Camping:</strong> On-site available (€20-30/night)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Planning Ahead</h3>
+                        <div class="modal-details">
+                            <p><strong>Accommodation:</strong> Book early if camping</p>
+                            <p><strong>Best Days:</strong> Weekend days busiest</p>
+                            <p><strong>What to Bring:</strong> Tent (if camping), sunscreen, change of clothes</p>
+                            <p><strong>Weather:</strong> Summer (20-25°C), bring sun protection</p>
+                        </div>
+                    </div>
+                `
+            },
+            jrglidding: {
+                title: "World Junior Gliding Championships 2026",
+                date: "August 2026",
+                location: "Elchingen Airfield, Härtsfeld",
+                distance: "120km",
+                price: "FREE (spectating)",
+                details: `
+                    <div class="modal-section">
+                        <h3>Overview</h3>
+                        <p class="card-description">80 young pilots from 15+ nations competing at Elchingen airfield. High-performance gliders and incredible thermals. Watch future champions soar at world-class competition!</p>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Championship Details</h3>
+                        <div class="modal-details">
+                            <p><strong>Participants:</strong> 80 junior pilots (under 19)</p>
+                            <p><strong>Countries:</strong> 15+ nations represented</p>
+                            <p><strong>Duration:</strong> Multi-week competition (typical 2-3 weeks)</p>
+                            <p><strong>Aircraft:</strong> Modern high-performance gliders</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>For Gliding Enthusiasts</h3>
+                        <div class="modal-details">
+                            <p><strong>✈️ Elite Soaring:</strong> Watch world-class gliding</p>
+                            <p><strong>✈️ Thermal Development:</strong> Excellent thermals in August</p>
+                            <p><strong>✈️ International Community:</strong> Meet pilots from worldwide</p>
+                            <p><strong>✈️ Future Stars:</strong> Watch rising talents in competition</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Spectator Information</h3>
+                        <div class="modal-details">
+                            <p><strong>Admission:</strong> FREE spectating</p>
+                            <p><strong>Best Viewing:</strong> Morning briefings, afternoon launch times</p>
+                            <p><strong>Facilities:</strong> Café, seating areas, information center</p>
+                            <p><strong>Photography:</strong> Welcome (check safety zones)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Getting There</h3>
+                        <div class="modal-details">
+                            <p><strong>Location:</strong> Elchingen, Härtsfeld plateau</p>
+                            <p><strong>Distance:</strong> 120km from Hallbergmoos (~1.5 hours)</p>
+                            <p><strong>Parking:</strong> Free parking at airfield</p>
+                            <p><strong>Access:</strong> Easy road access, scenic drive</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Planning Your Visit</h3>
+                        <div class="modal-details">
+                            <p><strong>Best Days:</strong> Mid-week usually less crowded</p>
+                            <p><strong>Ideal Times:</strong> 10am-4pm for maximum flight activity</p>
+                            <p><strong>Weather:</strong> August summer weather, bring sunscreen</p>
+                            <p><strong>Tip:</strong> Bring binoculars for better viewing!</p>
+                        </div>
+                    </div>
+                `
+            },
+            iga: {
+                title: "IGA Munich - International Garden Exposition",
+                date: "April 25 - Oct 4, 2026",
+                location: "Munich",
+                distance: "28km",
+                price: "€14 daily",
+                details: `
+                    <div class="modal-section">
+                        <h3>Overview</h3>
+                        <p class="card-description">Vast landscape park with international garden designs, botanical exhibitions, culinary experiences, and relaxing walking trails. 6-month spring/summer celebration!</p>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Main Features</h3>
+                        <div class="modal-details">
+                            <p><strong>✓ International Gardens:</strong> Designs from around the world</p>
+                            <p><strong>✓ Botanical Exhibitions:</strong> Plants, flowers, landscaping</p>
+                            <p><strong>✓ Walking Trails:</strong> Scenic pathways throughout park</p>
+                            <p><strong>✓ Restaurants & Cafés:</strong> On-site dining options</p>
+                            <p><strong>✓ Events & Concerts:</strong> Regular live performances</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Event Details</h3>
+                        <div class="modal-details">
+                            <p><strong>Duration:</strong> 6 months (April 25 - Oct 4)</p>
+                            <p><strong>Daily Admission:</strong> €14</p>
+                            <p><strong>Season Ticket:</strong> €59 (great value for multiple visits)</p>
+                            <p><strong>Hours:</strong> 9am-dusk daily</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Seasonal Highlights</h3>
+                        <div class="modal-details">
+                            <p><strong>April-May:</strong> Spring blooms, fresh plantings</p>
+                            <p><strong>June-July:</strong> Full flower displays, outdoor concerts</p>
+                            <p><strong>August-September:</strong> Summer variety, events continue</p>
+                            <p><strong>October:</strong> Fall colors, seasonal transitions</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Getting There</h3>
+                        <div class="modal-details">
+                            <p><strong>Location:</strong> Munich southern area</p>
+                            <p><strong>Distance:</strong> 28km from Hallbergmoos</p>
+                            <p><strong>Public Transport:</strong> Direct U-Bahn access</p>
+                            <p><strong>Parking:</strong> Ample parking available</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Best For</h3>
+                        <div class="modal-details">
+                            <p><strong>Relaxation:</strong> Peaceful garden walks</p>
+                            <p><strong>Photography:</strong> Beautiful landscape shots</p>
+                            <p><strong>Nature Lovers:</strong> Botanical interest</p>
+                            <p><strong>Families:</strong> Day trips, picnics, playgrounds</p>
+                        </div>
+                    </div>
+                `
+            },
+            airshow: {
+                title: "Munich Air Show - Aviation Spectacle",
+                date: "July 18-20, 2026",
+                location: "Munich Airport",
+                distance: "30km",
+                price: "€35-55",
+                details: `
+                    <div class="modal-section">
+                        <h3>Overview</h3>
+                        <p class="card-description">International airshow with aerobatic demonstrations, military aircraft, and experimental designs. Perfect for aviation professionals and enthusiasts!</p>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>For Aeronautical Engineers</h3>
+                        <div class="modal-details">
+                            <p><strong>✈️ Aircraft Exhibits:</strong> Latest commercial & military designs</p>
+                            <p><strong>✈️ Aerobatic Shows:</strong> High-performance demonstrations</p>
+                            <p><strong>✈️ Experimental Aircraft:</strong> Cutting-edge prototypes</p>
+                            <p><strong>✈️ Professional Displays:</strong> Companies showcasing innovations</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Event Details</h3>
+                        <div class="modal-details">
+                            <p><strong>Duration:</strong> 3 days (July 18-20)</p>
+                            <p><strong>Hours:</strong> 9am-6pm daily</p>
+                            <p><strong>Admission:</strong> €35-55 depending on seating/viewing areas</p>
+                            <p><strong>Parking:</strong> On-site €10</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>What to See</h3>
+                        <div class="modal-details">
+                            <p><strong>✓ Static Displays:</strong> Close-up aircraft inspection</p>
+                            <p><strong>✓ Flying Demonstrations:</strong> Fighter jets, helicopters, gliders</p>
+                            <p><strong>✓ Company Booths:</strong> Aerospace companies exhibiting</p>
+                            <p><strong>✓ Air Force Displays:</strong> Military capabilities showcase</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Getting There</h3>
+                        <div class="modal-details">
+                            <p><strong>Location:</strong> Munich Airport (MUC)</p>
+                            <p><strong>Distance:</strong> 30km from Hallbergmoos</p>
+                            <p><strong>Parking:</strong> €10 at airfield</p>
+                            <p><strong>Public Transport:</strong> Airport train available</p>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-section">
+                        <h3>Booking</h3>
+                        <div class="modal-details">
+                            <p><strong>Tickets:</strong> Available online in advance</p>
+                            <p><strong>Best Seats:</strong> VIP viewing areas offer premium views</p>
+                            <p><strong>Busiest:</strong> Weekends (book early)</p>
+                            <p><strong>Weather:</strong> Sunny July - bring sun protection!</p>
+                        </div>
+                    </div>
+                `
+            }
         };
 
-        const event = eventDetails[eventId];
-        if (event) {
-            document.getElementById('modalTitle').textContent = event.title;
-            document.getElementById('modalBody').innerHTML = event.content;
-            document.getElementById('eventModal').classList.add('active');
+        function openEventModal(eventId) {
+            const event = eventDatabase[eventId];
+            if (!event) return;
+            
+            const modal = document.getElementById('eventModal');
+            const modalTitle = document.getElementById('modalTitle');
+            const modalBody = document.getElementById('modalBody');
+            
+            modalTitle.textContent = event.title;
+            
+            // Build modal content
+            let content = `
+                <div class="modal-section">
+                    <div class="modal-details">
+                        <p><strong>📅 When:</strong> ${event.date}</p>
+                        <p><strong>📍 Where:</strong> ${event.location}</p>
+                        <p><strong>💶 Price:</strong> ${event.price}</p>
+                        <p><strong>📏 Distance:</strong> ${event.distance}</p>
+                    </div>
+                </div>
+            `;
+            
+            content += event.details;
+            
+            modalBody.innerHTML = content;
+            modal.classList.add('active');
+            
+            // Scroll modal to top
+            document.querySelector('.modal-body').scrollTop = 0;
         }
-    }
 
-    function closeEventModal() {
-        document.getElementById('eventModal').classList.remove('active');
-    }
-
-    // Close modal when clicking outside
-    window.onclick = function(event) {
-        const modal = document.getElementById('eventModal');
-        if (event.target === modal) {
+        function closeEventModal() {
+            const modal = document.getElementById('eventModal');
             modal.classList.remove('active');
         }
-    };
 
-    // --- Central data-refresh orchestration for v55 ---
+        // Close modal when clicking outside of it
+        window.onclick = function(event) {
+            const modal = document.getElementById('eventModal');
+            if (event.target == modal) {
+                modal.classList.remove('active');
+            }
+        }
 
-    // Placeholder functions – plug real APIs in here later
-    async function fetchAndRenderEvents() {
-        // Example:
-        // const res = await fetch('/api/events');
-        // const data = await res.json();
-        // updateEventsDOM(data);
-        return;
-    }
+        function updateDateTime() {
+            const now = new Date();
+            const options = {
+                weekday: 'long',
+                year: 'numeric',
+                month: 'long',
+                day: 'numeric',
+                hour: '2-digit',
+                minute: '2-digit',
+                timeZone: 'Europe/Berlin'
+            };
+            document.getElementById('currentDateTime').textContent = now.toLocaleDateString('en-US', options) + ' CET';
+        }
 
-    async function fetchAndRenderWeather() {
-        // Example:
-        // const res = await fetch('/api/weather');
-        // const data = await res.json();
-        // updateWeatherDOM(data);
-        return;
-    }
+        function switchTab(tabName, button) {
+            const tabs = document.querySelectorAll('.tab-content');
+            tabs.forEach(tab => tab.classList.remove('active'));
 
-    async function fetchAndRenderGliding() {
-        // Example:
-        // const res = await fetch('/api/gliding');
-        // const data = await res.json();
-        // updateGlidingDOM(data);
-        return;
-    }
+            const buttons = document.querySelectorAll('.tab-btn');
+            buttons.forEach(btn => btn.classList.remove('active'));
 
-    function updateDateTime() {
-        const now = new Date();
-        const timeStr = now.toLocaleString('en-GB', {
-            weekday: 'long',
-            year: 'numeric',
-            month: 'long',
-            day: 'numeric',
-            hour: '2-digit',
-            minute: '2-digit'
-        });
-        document.getElementById('currentDateTime').textContent = timeStr + ' CET';
-    }
+            document.getElementById(tabName).classList.add('active');
+            button.classList.add('active');
+        }
 
-    async function refreshAllData() {
-        const statusDiv = document.getElementById('refreshStatus');
-        statusDiv.textContent = 'Refreshing...';
-
-        try {
-            // Refresh ALL sources in parallel
-            await Promise.all([
-                fetchAndRenderEvents(),
-                fetchAndRenderWeather(),
-                fetchAndRenderGliding()
-            ]); // Using Promise.all for coordinated refresh[web:441]
-
+        document.addEventListener('DOMContentLoaded', function() {
             updateDateTime();
-            statusDiv.textContent = 'Last updated: just now';
-        } catch (err) {
-            console.error('Refresh failed', err);
-            statusDiv.textContent = 'Refresh failed – check connection';
-        }
-
-        setTimeout(() => {
-            statusDiv.textContent = '';
-        }, 3000);
-    }
-
-    function manualRefresh() {
-        refreshAllData();
-    }
-
-    // Auto-refresh
-    let autoRefreshInterval = null;
-    const autoRefreshToggle = document.getElementById('autoRefreshToggle');
-    const refreshInterval = document.getElementById('refreshInterval');
-    const refreshStatus = document.getElementById('refreshStatus');
-
-    function setupAutoRefresh() {
-        if (autoRefreshInterval) {
-            clearInterval(autoRefreshInterval);
-            autoRefreshInterval = null;
-        }
-
-        if (autoRefreshToggle.checked) {
-            const intervalMs = parseInt(refreshInterval.value, 10);
-
-            // Immediate full refresh
-            manualRefresh();
-
-            // Schedule subsequent full refreshes
-            autoRefreshInterval = setInterval(() => {
-                manualRefresh();
-                refreshStatus.textContent = `Auto-refresh (${intervalMs / 60000} min)`;
-            }, intervalMs);
-
-            refreshStatus.textContent = `Auto-refresh (${intervalMs / 60000} min)`;
-        } else {
-            refreshStatus.textContent = '';
-        }
-    }
-
-    autoRefreshToggle.addEventListener('change', setupAutoRefresh);
-
-    refreshInterval.addEventListener('change', () => {
-        if (autoRefreshToggle.checked) {
-            setupAutoRefresh();
-        }
-    });
-
-    // Initial load for v55
-    window.addEventListener('load', function() {
-        updateDateTime();
-        refreshAllData();
-    });
-</script>
+        });
+    </script>
+</body>
+</html>
